@@ -11,6 +11,7 @@ const HeroCanvas = dynamic(() => import('@/components/3d/HeroCanvas'), {
   loading: () => null,
 });
 
+
 const TAGLINES = [
   'We Build. We Automate. We Scale.',
   'Premium SAAS Solutions for Modern Businesses.',
@@ -91,12 +92,24 @@ const stats = [
 ];
 
 export default function Hero() {
+  const [isDesktop, setIsDesktop] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia('(min-width: 1024px)');
+    setIsDesktop(mq.matches);
+    const handler = (e: MediaQueryListEvent) => setIsDesktop(e.matches);
+    mq.addEventListener('change', handler);
+    return () => mq.removeEventListener('change', handler);
+  }, []);
+
   return (
     <section className="relative w-full overflow-hidden" style={{ minHeight: '100vh', background: '#0d0d0c' }}>
-      {/* 3D Canvas Background */}
-      <div className="absolute inset-0 z-0">
-        <HeroCanvas />
-      </div>
+      {/* 3D Canvas Background - Desktop only to save mobile performance */}
+      {isDesktop && (
+        <div className="absolute inset-0 z-0">
+          <HeroCanvas />
+        </div>
+      )}
 
       {/* Gradient overlays */}
       <div className="absolute inset-0 z-[1]"
