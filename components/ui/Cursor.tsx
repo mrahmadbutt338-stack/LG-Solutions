@@ -1,12 +1,20 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 export default function Cursor() {
   const cursorRef = useRef<HTMLDivElement>(null);
   const cursorDotRef = useRef<HTMLDivElement>(null);
+  const [isHoverDevice, setIsHoverDevice] = useState(false);
 
   useEffect(() => {
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      setIsHoverDevice(true);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!isHoverDevice) return;
     const cursor = cursorRef.current;
     const dot = cursorDotRef.current;
     if (!cursor || !dot) return;
@@ -56,7 +64,9 @@ export default function Cursor() {
         el.removeEventListener('mouseleave', onMouseLeaveInteractive);
       });
     };
-  }, []);
+  }, [isHoverDevice]);
+
+  if (!isHoverDevice) return null;
 
   return (
     <>

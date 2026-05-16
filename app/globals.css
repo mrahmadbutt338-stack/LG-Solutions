@@ -112,6 +112,7 @@ h1, h2, h3, h4, h5, h6 {
   background-size: 300% 100%;
   border-radius: inherit;
   animation: borderFlow 3s linear infinite;
+  will-change: background-position;
   z-index: -1;
 }
 @keyframes borderFlow {
@@ -154,6 +155,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 .antigravity {
   animation: antigravityFloat 6s ease-in-out infinite;
+  will-change: transform;
 }
 
 /* Page transition */
