@@ -7,9 +7,10 @@ import Testimonials from '@/components/sections/Testimonials';
 import CTA from '@/components/sections/CTA';
 import Process from '@/components/sections/Process';
 import type { Metadata } from 'next';
-import { generateSEO, organizationSchema } from '@/lib/seo';
+import { generateSEO, organizationSchema, websiteSchema } from '@/lib/seo';
+import JsonLd from '@/components/ui/JsonLd';
 
-export const metadata: Metadata = generateSEO({
+export const metadata: Metadata = generateSEO({ 
   title: 'Logitrix Solutions — We Build. We Automate. We Scale.',
   description:
     'Pakistan\'s premium digital agency for web development, app development, AI automation & SAAS. 50+ projects delivered. Get started today.',
@@ -19,7 +20,9 @@ export const metadata: Metadata = generateSEO({
 
 export default function HomePage() {
   return (
-    <>
+    <main className="min-h-screen">
+      <JsonLd data={organizationSchema} />
+      <JsonLd data={websiteSchema} />
       <Hero />
       <Services />
       <AboutSection />
@@ -28,6 +31,6 @@ export default function HomePage() {
       <Testimonials />
       <Pricing />
       <CTA />
-    </>
+    </main>
   );
 }
