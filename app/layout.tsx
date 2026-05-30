@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import { Inter, Cinzel, Rajdhani } from 'next/font/google';
 import './globals.css';
 import { Toaster } from 'react-hot-toast';
-import Cursor from '@/components/ui/Cursor';
-import FloatingContactGroup from '@/components/ui/FloatingContactGroup';
-import { organizationSchema, websiteSchema } from '@/lib/seo';
+import Cursor from '../components/ui/Cursor';
+import FloatingContactGroup from '../components/ui/FloatingContactGroup';
+import { organizationSchema, websiteSchema } from '../lib/seo';
 
 const inter = Inter({
   subsets: ['latin'],
