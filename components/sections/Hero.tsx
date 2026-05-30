@@ -141,23 +141,6 @@ export default function Hero() {
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8 relative group cursor-default"
-          style={{
-            background: 'rgba(212,175,55,0.05)',
-            border: '1px solid rgba(212,175,55,0.4)',
-            boxShadow: '0 0 20px rgba(212,175,55,0.1) inset'
-          }}
-        >
-          <div className="absolute inset-0 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-gradient-to-r from-transparent via-[rgba(212,175,55,0.2)] to-transparent -skew-x-12 animate-[shimmer_2s_infinite]" />
-          <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse shadow-[0_0_8px_#22c55e]" />
-          <span className="font-rajdhani text-xs tracking-[0.3em] text-accent-mid uppercase">System Online • Ready for Projects</span>
-        </motion.div>
-
-        {/* Badge */}
-        <motion.div
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-8 relative group cursor-default overflow-hidden"
           style={{
             background: 'rgba(212,175,55,0.03)',
@@ -167,7 +150,7 @@ export default function Hero() {
         >
           <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
           <span className="w-1.5 h-1.5 rounded-full bg-green-500 shadow-[0_0_10px_#22c55e]" />
-          <span className="font-inter text-[10px] tracking-[0.2em] text-accent-mid uppercase font-semibold">Ready for New Projects</span>
+          <span className="font-inter text-[10px] tracking-[0.2em] text-accent-mid uppercase font-semibold">System Online • Ready for New Projects</span>
         </motion.div>
 
         {/* Main heading */}

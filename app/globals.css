@@ -30,7 +30,7 @@ html {
 body {
   background-color: #232322;
   color: #c0c0c0;
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), sans-serif;
   overflow-x: hidden;
 }
 
@@ -54,7 +54,7 @@ body {
 
 /* Typography */
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), sans-serif;
   color: #ffffff;
 }
 
@@ -195,7 +195,7 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: 8px;
   padding: 14px 18px;
   color: #fff;
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-inter), sans-serif;
   font-size: 16px;
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
   width: 100%;

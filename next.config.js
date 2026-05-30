@@ -9,13 +9,6 @@ const nextConfig = {
     ],
   },
   output: 'standalone',
-  // Disable static optimization for problematic pages during build if needed
-  typescript: {
-    ignoreBuildErrors: true,
-  },
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
 };
 
 module.exports = nextConfig;

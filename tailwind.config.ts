@@ -24,8 +24,9 @@ const config: Config = {
         },
       },
       fontFamily: {
-        cinzel: ['Inter', 'sans-serif'],
-        rajdhani: ['Inter', 'sans-serif'],
+        inter: ['var(--font-inter)', 'sans-serif'],
+        cinzel: ['var(--font-cinzel)', 'serif'],
+        rajdhani: ['var(--font-rajdhani)', 'sans-serif'],
       },
       backgroundImage: {
         'gold-gradient': 'linear-gradient(135deg, #b8860b 0%, #ffd700 50%, #fdbe33 100%)',
