@@ -1,6 +1,9 @@
 const { Client } = require('pg');
 const client = new Client({
-  connectionString: "postgresql://postgres:LogitrixMadha786@db.tuujorhndbjsryyfxlgb.supabase.co:5432/postgres",
+  connectionString: "postgresql://postgres.tuujorhndbjsryyfxlgb:LogitrixMadha786@aws-1-ap-south-1.pooler.supabase.com:6543/postgres",
+  ssl: {
+    rejectUnauthorized: false
+  }
 });
 
 client.connect()
