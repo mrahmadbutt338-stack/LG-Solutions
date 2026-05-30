@@ -1,13 +1,15 @@
-import Hero from '@/components/sections/Hero';
-import Services from '@/components/sections/Services';
-import AboutSection from '@/components/sections/About';
-import Portfolio from '@/components/sections/Portfolio';
-import Pricing from '@/components/sections/Pricing';
-import Testimonials from '@/components/sections/Testimonials';
-import CTA from '@/components/sections/CTA';
-import Process from '@/components/sections/Process';
+import Hero from '../../components/sections/Hero';
+import Services from '../../components/sections/Services';
+import AboutSection from '../../components/sections/About';
+import Portfolio from '../../components/sections/Portfolio';
+import Testimonials from '../../components/sections/Testimonials';
+import Process from '../../components/sections/Process';
+import Pricing from '../../components/sections/Pricing';
+import Contact from '../../components/sections/Contact';
+import CTA from '../../components/sections/CTA';
+import JsonLd from '../../components/ui/JsonLd';
 import type { Metadata } from 'next';
-import { generateSEO } from '@/lib/seo';
+import { generateSEO } from '../../lib/seo';
 
 export const metadata: Metadata = generateSEO({ 
   title: 'Logitrix Solutions — We Build. We Automate. We Scale.',

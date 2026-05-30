@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { prisma } from '@/lib/prisma';
-import { newsletterSchema } from '@/lib/validations';
-import { sendNewsletterWelcome } from '@/lib/email';
+import { prisma } from '../../../lib/prisma';
+import { newsletterSchema } from '../../../lib/validations';
+import { sendNewsletterWelcome } from '../../../lib/email';
 
 export async function POST(req: NextRequest) {
   try {

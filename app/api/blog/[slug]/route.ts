@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { prisma } from '@/lib/prisma';
+import { prisma } from '../../../../lib/prisma';
+import { auth } from '../../../../lib/auth';
 
 export async function PATCH(req: NextRequest, { params }: { params: { slug: string } }) {
   try {

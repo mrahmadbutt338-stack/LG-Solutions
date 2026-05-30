@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import Navbar from '@/components/ui/Navbar';
-import Footer from '@/components/ui/Footer';
-import Loader from '@/components/ui/Loader';
+import Navbar from '../../components/ui/Navbar';
+import Footer from '../../components/ui/Footer';
+import Loader from '../../components/ui/Loader';
 
 export const metadata: Metadata = {
   title: 'Logitrix Solutions — Premium Digital Agency Pakistan',
