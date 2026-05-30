@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { generateSEO } from '@/lib/seo';
+import { generateSEO } from '../../../lib/seo';
 import Link from 'next/link';
 
 export const metadata: Metadata = generateSEO({

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import { generateSEO } from '@/lib/seo';
+import { generateSEO } from '../../../lib/seo';
 import { Phone, Mail, MapPin, MessageSquare, Clock } from 'lucide-react';
-import ContactForm from '@/components/sections/Contact';
+import ContactForm from '../../../components/sections/Contact';
 
 export const metadata: Metadata = generateSEO({
   title: 'Contact Logitrix Solutions — Get a Free Consultation',

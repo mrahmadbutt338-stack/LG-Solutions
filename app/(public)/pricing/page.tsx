@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import { generateSEO } from '@/lib/seo';
-import Pricing from '@/components/sections/Pricing';
+import { generateSEO } from '../../../lib/seo';
+import Pricing from '../../../components/sections/Pricing';
 import Link from 'next/link';
 import { Check } from 'lucide-react';
 
