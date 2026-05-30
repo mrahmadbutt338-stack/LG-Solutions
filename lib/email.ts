@@ -8,8 +8,6 @@ const transporter = nodemailer.createTransport({
     user: process.env.EMAIL_USER,
     pass: process.env.EMAIL_PASS,
   },
-  debug: true, // Enable debug output
-  logger: true, // Log information to console
 });
 
 interface ContactEmailData {
@@ -25,8 +23,6 @@ interface ContactEmailData {
 
 export async function sendContactNotification(data: ContactEmailData) {
   const adminEmail = process.env.EMAIL_USER || 'logitrixsolutions@gmail.com';
-  console.log('Sending notification to admin:', adminEmail);
-  console.log('Using credentials:', { user: process.env.EMAIL_USER, pass: process.env.EMAIL_PASS ? 'SET' : 'MISSING' });
 
   await transporter.sendMail({
     from: `"Logitrix Solutions" <${adminEmail}>`,

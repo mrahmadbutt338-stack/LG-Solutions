@@ -41,14 +41,10 @@ export async function POST(req: NextRequest) {
 
     // Send emails (non-blocking)
     try {
-      console.log('Attempting to send emails with user:', process.env.EMAIL_USER);
-      console.log('Email pass exists:', !!process.env.EMAIL_PASS);
-      
       await Promise.all([
         sendContactNotification(data),
         sendAutoReply(data),
       ]);
-      console.log('Emails sent successfully');
     } catch (emailError) {
       console.error('Email send failed:', emailError);
       // Don't fail the request if email fails
