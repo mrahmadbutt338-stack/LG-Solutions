@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { signOut } from 'next-auth/react';
-import { cn } from '@/lib/utils';
+import { cn } from '../../lib/utils';
 
 const navItems = [
   { href: '/admin', label: 'Dashboard', icon: '📊', exact: true },

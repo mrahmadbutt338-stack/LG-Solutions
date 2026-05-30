@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { Star, ChevronLeft, ChevronRight } from 'lucide-react';
-import SectionHeader from '@/components/ui/SectionHeader';
+import SectionHeader from '../ui/SectionHeader';
 
 const testimonials = [
   {

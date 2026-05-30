@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { generateSEO } from '../../../../lib/seo';
 import Link from 'next/link';
 import { Check, ArrowRight, ArrowLeft } from 'lucide-react';
-import SectionHeader from '@/components/ui/SectionHeader';
+import SectionHeader from '../../../../components/ui/SectionHeader';
 
 const services = [
   {

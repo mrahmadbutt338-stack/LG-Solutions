@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { generateSEO } from '../../../../lib/seo';
 import Link from 'next/link';
 import { ArrowLeft, ExternalLink, Github, CheckCircle2 } from 'lucide-react';
-import SectionHeader from '@/components/ui/SectionHeader';
+import SectionHeader from '../../../../components/ui/SectionHeader';
 
 const projects = [
   {

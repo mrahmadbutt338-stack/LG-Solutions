@@ -1,4 +1,4 @@
-import SectionHeader from '@/components/ui/SectionHeader';
+import SectionHeader from '../ui/SectionHeader';
 
 const steps = [
   { num: '01', title: 'Discovery', desc: 'We analyze your business, goals, target audience, and competitive landscape to build a solid foundation.', icon: '🔍' },

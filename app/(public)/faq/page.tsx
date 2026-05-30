@@ -1,7 +1,8 @@
 'use client';
 
 import { useState } from 'react';
-import type { Metadata } from 'next';
+import { generateSEO } from '../../../lib/seo';
+import SectionHeader from '../../../components/ui/SectionHeader';
 import { ChevronDown } from 'lucide-react';
 import Link from 'next/link';
 

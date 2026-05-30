@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { generateSEO } from '../../../lib/seo';
 import Link from 'next/link';
 import { ArrowRight, BarChart3, Clock, Target } from 'lucide-react';
-import SectionHeader from '@/components/ui/SectionHeader';
+import SectionHeader from '../../../components/ui/SectionHeader';
 
 export const metadata: Metadata = generateSEO({
   title: 'Case Studies — In-Depth Success Stories',

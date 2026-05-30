@@ -3,7 +3,8 @@
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { contactSchema, type ContactFormData } from '@/lib/validations';
+import { contactSchema, type ContactFormData } from '../../lib/validations';
+import { cn } from '../../lib/utils';
 import toast from 'react-hot-toast';
 import { Phone, Mail, MapPin, MessageSquare, Send, Clock } from 'lucide-react';
 

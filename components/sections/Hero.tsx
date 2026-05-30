@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 import { motion } from 'framer-motion';
 
-const HeroCanvas = dynamic(() => import('@/components/3d/HeroCanvas'), {
+const HeroCanvas = dynamic(() => import('../3d/HeroCanvas'), {
   ssr: false,
   loading: () => null,
 });
