@@ -12,6 +12,7 @@ const nextConfig = {
     serverActions: { allowedOrigins: ['localhost:3000'] },
     optimizePackageImports: ['lucide-react', 'react-icons', 'framer-motion'],
   },
+  output: 'standalone',
 };
 
 module.exports = nextConfig;
