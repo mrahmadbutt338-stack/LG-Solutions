@@ -31,27 +31,24 @@ export default function Loader() {
       }}
     >
       {/* Rotating rings */}
-      <div className="relative w-32 h-32 mb-8">
+      <div className="relative w-40 h-40 mb-8 flex items-center justify-center">
         <div
           className="absolute inset-0 rounded-full border-2 border-transparent animate-spin"
           style={{ borderTopColor: '#ffd700', animationDuration: '1.2s' }}
         />
         <div
-          className="absolute inset-3 rounded-full border border-transparent animate-spin"
+          className="absolute inset-4 rounded-full border border-transparent animate-spin"
           style={{ borderBottomColor: '#b8860b', animationDuration: '0.8s', animationDirection: 'reverse' }}
         />
-        <div className="absolute inset-0 flex items-center justify-center">
-          <span
-            className="font-cinzel font-black text-4xl"
-            style={{ color: '#ffd700', textShadow: '0 0 30px rgba(255,215,0,0.8)' }}
-          >
-            L
-          </span>
-        </div>
+        <img
+          src="/loading-logo.png"
+          alt="Loading..."
+          className="w-48 h-48 object-contain mix-blend-screen relative z-10"
+        />
       </div>
 
-      <div className="font-cinzel text-white text-lg tracking-[0.4em] mb-1">LOGITRIX</div>
-      <div className="font-rajdhani text-accent-mid text-xs tracking-[0.6em] mb-8">SOLUTIONS</div>
+      <div className="font-inter font-black text-white text-lg tracking-[0.4em] mb-1">LOGITRIX</div>
+      <div className="font-inter text-accent-mid text-[10px] tracking-[0.6em] mb-8 font-bold">SOLUTIONS</div>
 
       {/* Progress bar */}
       <div className="w-48 h-px bg-white/10 rounded-full overflow-hidden">
@@ -63,7 +60,7 @@ export default function Loader() {
           }}
         />
       </div>
-      <div className="font-rajdhani text-accent-dark text-xs mt-3 tracking-widest">
+      <div className="font-inter text-accent-dark text-[10px] mt-3 tracking-widest font-bold">
         {Math.min(Math.round(progress), 100)}%
       </div>
     </div>

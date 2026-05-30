@@ -42,24 +42,21 @@ export default function About() {
                   <div className="absolute inset-4 rounded-full"
                     style={{ border: '1px solid rgba(212,175,55,0.3)', animation: 'spin 10s linear infinite' }}
                   />
-                  <Image
+                  <img
                     src="/logo.png"
-                    alt="Logitrix Solutions"
-                    width={128}
-                    height={128}
-                    className="relative z-10 antigravity"
-                    style={{ filter: 'drop-shadow(0 0 40px rgba(255,215,0,0.4))' }}
+                    alt="Logitrix Logo"
+                    className="w-24 h-24 object-contain relative z-10 antigravity"
                   />
                 </div>
-                <h3 className="font-cinzel font-bold text-white text-xl mb-2">Logitrix Solutions</h3>
-                <p className="font-rajdhani text-accent-mid text-sm italic">&ldquo;We Build. We Automate. We Scale.&rdquo;</p>
+                <h3 className="font-inter font-black text-white text-xl mb-2 tracking-tight">Logitrix Solutions</h3>
+                <p className="font-inter text-accent-mid text-sm italic opacity-70">&ldquo;We Build. We Automate. We Scale.&rdquo;</p>
 
                 {/* Stats inline */}
                 <div className="grid grid-cols-3 gap-4 mt-8 pt-8 border-t border-gold-dark/10">
                   {[['50+', 'Projects'], ['30+', 'Clients'], ['5⭐', 'Rating']].map(([val, label]) => (
                     <div key={label} className="text-center">
-                      <div className="font-cinzel font-bold text-xl mb-0.5" style={{ color: '#ffd700' }}>{val}</div>
-                      <div className="font-rajdhani text-[10px] tracking-widest text-accent-dark uppercase">{label}</div>
+                      <div className="font-inter font-bold text-xl mb-0.5" style={{ color: '#ffd700' }}>{val}</div>
+                      <div className="font-inter text-[9px] tracking-widest text-accent-dark uppercase font-bold">{label}</div>
                     </div>
                   ))}
                 </div>
@@ -69,18 +66,18 @@ export default function About() {
               <div className="absolute -top-4 -right-4 glass rounded-xl px-4 py-3 antigravity"
                 style={{ border: '1px solid rgba(212,175,55,0.2)', animationDelay: '1s' }}>
                 <div className="text-lg mb-0.5">🚀</div>
-                <div className="font-cinzel text-[10px] text-white">SAAS-First</div>
+                <div className="font-inter font-bold text-[9px] text-white uppercase tracking-wider">SAAS-First</div>
               </div>
               <div className="absolute -bottom-4 -left-4 glass rounded-xl px-4 py-3 antigravity"
                 style={{ border: '1px solid rgba(212,175,55,0.2)', animationDelay: '2s' }}>
                 <div className="text-lg mb-0.5">🤖</div>
-                <div className="font-cinzel text-[10px] text-white">AI-Powered</div>
+                <div className="font-inter font-bold text-[9px] text-white uppercase tracking-wider">AI-Powered</div>
               </div>
             </div>
 
             {/* Tech stack marquee */}
             <div className="mt-10 overflow-hidden">
-              <p className="font-rajdhani text-[10px] tracking-[0.3em] text-accent-dark uppercase mb-4 text-center">Tech We Master</p>
+              <p className="font-inter text-[10px] tracking-[0.3em] text-accent-dark uppercase mb-4 text-center font-bold">Tech We Master</p>
               <div className="relative">
                 <div className="marquee-track gap-3 flex">
                   {[...techStack, ...techStack].map((tech, i) => (
@@ -95,18 +92,18 @@ export default function About() {
           <div className="order-1 lg:order-2">
             <div className="inline-flex items-center gap-2 mb-6">
               <span className="h-px w-8" style={{ background: 'linear-gradient(90deg, transparent, #d4af37)' }} />
-              <span className="font-rajdhani text-xs tracking-[0.4em] uppercase text-gold-dark">Who We Are</span>
+              <span className="font-inter text-[10px] tracking-[0.4em] uppercase text-gold-dark font-bold">Who We Are</span>
             </div>
 
-            <h2 className="font-cinzel font-bold text-white mb-6"
+            <h2 className="font-inter font-black text-white mb-6 tracking-tight"
               style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.8rem)' }}>
               Pakistan&apos;s Most <span className="gold-text">Trusted</span> Digital Agency
             </h2>
 
-            <p className="font-rajdhani text-accent-mid leading-relaxed mb-6">
-              Logitrix Solutions is a premium SAAS-based digital agency transforming businesses through cutting-edge technology. We specialize in web development, mobile apps, AI automation, and comprehensive digital strategies.
+            <p className="font-inter text-accent-mid leading-relaxed mb-6 opacity-80">
+              Logitrix Solutions is a premium SAAS-based digital agency founded by Madha Arif, dedicated to transforming businesses through cutting-edge technology. We specialize in web development, mobile apps, AI automation, and comprehensive digital strategies.
             </p>
-            <p className="font-rajdhani text-accent-mid leading-relaxed mb-8">
+            <p className="font-inter text-accent-mid leading-relaxed mb-8 opacity-80">
               Our team of expert developers, designers, and strategists combine creativity with technical excellence to deliver solutions that don&apos;t just look great — they perform exceptionally and scale seamlessly.
             </p>
 
@@ -116,14 +113,14 @@ export default function About() {
                 <div key={i} className="glass rounded-xl p-4"
                   style={{ border: '1px solid rgba(212,175,55,0.1)' }}>
                   <div className="text-xl mb-2">{v.icon}</div>
-                  <div className="font-cinzel text-white text-sm font-bold mb-1">{v.title}</div>
-                  <div className="font-rajdhani text-accent-dark text-xs">{v.desc}</div>
+                  <div className="font-inter text-white text-sm font-bold mb-1 uppercase tracking-tight">{v.title}</div>
+                  <div className="font-inter text-accent-dark text-xs opacity-70">{v.desc}</div>
                 </div>
               ))}
             </div>
 
             <div className="flex items-center gap-4">
-              <Link href="/about" className="btn-gold inline-flex items-center gap-2 text-sm">
+              <Link href="/about-us" className="btn-gold inline-flex items-center gap-2 text-sm">
                 Our Story <ArrowRight size={14} />
               </Link>
               <a href="https://wa.me/923061610701" target="_blank" rel="noopener noreferrer"

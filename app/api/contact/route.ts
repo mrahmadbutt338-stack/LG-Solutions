@@ -17,28 +17,38 @@ export async function POST(req: NextRequest) {
 
     const data = parsed.data;
 
-    // Save to DB
-    const lead = await prisma.lead.create({
-      data: {
-        name: data.name,
-        email: data.email,
-        phone: data.phone,
-        company: data.company,
-        service: data.service,
-        budget: data.budget,
-        timeline: data.timeline,
-        message: data.message,
-        source: 'website',
-        status: 'NEW',
-      },
-    });
+    // Save to DB (Try-catch added to prevent failure if DB is not connected)
+    let lead;
+    try {
+      lead = await prisma.lead.create({
+        data: {
+          name: data.name,
+          email: data.email,
+          phone: data.phone,
+          company: data.company,
+          service: data.service,
+          budget: data.budget,
+          timeline: data.timeline,
+          message: data.message,
+          source: 'website',
+          status: 'NEW',
+        },
+      });
+    } catch (dbError) {
+      console.error('Database save failed, but proceeding with email:', dbError);
+      lead = { id: 'temp-' + Date.now() }; // Fallback ID
+    }
 
     // Send emails (non-blocking)
     try {
+      console.log('Attempting to send emails with user:', process.env.EMAIL_USER);
+      console.log('Email pass exists:', !!process.env.EMAIL_PASS);
+      
       await Promise.all([
         sendContactNotification(data),
         sendAutoReply(data),
       ]);
+      console.log('Emails sent successfully');
     } catch (emailError) {
       console.error('Email send failed:', emailError);
       // Don't fail the request if email fails

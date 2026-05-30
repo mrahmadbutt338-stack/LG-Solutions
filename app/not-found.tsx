@@ -35,7 +35,7 @@ export default function NotFound() {
             { href: '/services', label: 'Our Services' },
             { href: '/portfolio', label: 'Portfolio' },
             { href: '/blog', label: 'Blog' },
-            { href: '/about', label: 'About Us' },
+            { href: '/about-us', label: 'About Us' },
           ].map((link) => (
             <Link key={link.href} href={link.href}
               className="font-rajdhani text-sm text-accent-mid hover:text-gold-light transition-colors underline underline-offset-4">

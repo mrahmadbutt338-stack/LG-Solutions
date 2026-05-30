@@ -37,18 +37,18 @@ export default function PortfolioPage() {
           }}
         />
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h1 className="font-cinzel font-black text-white mb-4" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}>
+          <h1 className="font-inter font-black text-white mb-4 tracking-tight uppercase" style={{ fontSize: 'clamp(2.5rem, 6vw, 4rem)' }}>
             Our <span className="gold-text">Portfolio</span>
           </h1>
-          <p className="font-rajdhani text-accent-mid text-xl max-w-2xl mx-auto mb-10">
+          <p className="font-inter text-accent-mid text-lg max-w-2xl mx-auto mb-10 opacity-70">
             Real projects. Real results. Explore our work across web, mobile, AI, and SAAS.
           </p>
           {/* Stats */}
           <div className="flex flex-wrap justify-center gap-10">
             {[['50+', 'Projects'], ['30+', 'Clients'], ['9+', 'Industries'], ['100%', 'Satisfaction']].map(([val, label]) => (
               <div key={label} className="text-center">
-                <div className="font-cinzel font-black text-3xl mb-1" style={{ color: '#ffd700' }}>{val}</div>
-                <div className="font-rajdhani text-xs tracking-widest text-accent-dark uppercase">{label}</div>
+                <div className="font-inter font-black text-3xl mb-1 tracking-tighter" style={{ color: '#ffd700' }}>{val}</div>
+                <div className="font-inter text-[9px] tracking-[0.2em] text-accent-dark uppercase font-bold">{label}</div>
               </div>
             ))}
           </div>
@@ -70,25 +70,25 @@ export default function PortfolioPage() {
                   <span className="text-6xl group-hover:scale-125 transition-transform duration-500">{project.emoji}</span>
                   <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                     style={{ background: 'rgba(0,0,0,0.6)' }}>
-                    <span className="font-cinzel text-white text-sm tracking-widest flex items-center gap-2">
+                    <span className="font-inter font-bold text-white text-[10px] tracking-[0.2em] uppercase flex items-center gap-2">
                       View Case Study <ExternalLink size={14} />
                     </span>
                   </div>
                   <div className="absolute top-3 right-3">
-                    <span className="tag-gold text-[10px]">{project.category}</span>
+                    <span className="tag-gold text-[10px] font-bold uppercase tracking-wider">{project.category}</span>
                   </div>
                 </div>
                 <div className="p-6">
-                  <h3 className="font-cinzel font-bold text-white text-base mb-2">{project.title}</h3>
-                  <p className="font-rajdhani text-accent-mid text-sm leading-relaxed mb-3 line-clamp-2">{project.description}</p>
-                  <div className="flex flex-wrap gap-1.5 mb-3">
+                  <h3 className="font-inter font-bold text-white text-base mb-2 tracking-tight uppercase tracking-wide">{project.title}</h3>
+                  <p className="font-inter text-accent-mid text-sm leading-relaxed mb-4 line-clamp-2 opacity-70">{project.description}</p>
+                  <div className="flex flex-wrap gap-1.5 mb-4">
                     {project.tags.map((tag) => (
-                      <span key={tag} className="text-[10px] font-rajdhani text-accent-dark border border-accent-dark/20 px-2 py-0.5 rounded">{tag}</span>
+                      <span key={tag} className="text-[9px] font-inter font-bold uppercase tracking-wider text-accent-dark border border-accent-dark/20 px-2 py-1 rounded bg-white/5 opacity-60">{tag}</span>
                     ))}
                   </div>
-                  <div className="flex items-center gap-2 pt-3 border-t border-gold-dark/10">
-                    <span className="w-2 h-2 rounded-full bg-green-400 flex-shrink-0" />
-                    <span className="font-rajdhani text-xs text-accent-mid">{project.results}</span>
+                  <div className="flex items-center gap-2 pt-4 border-t border-white/5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0 shadow-[0_0_8px_#22c55e]" />
+                    <span className="font-inter text-[10px] font-bold uppercase tracking-widest text-accent-mid opacity-60">{project.results}</span>
                   </div>
                 </div>
               </Link>

@@ -40,9 +40,13 @@ export default function AdminLoginPage() {
       <div className="relative z-10 w-full max-w-md">
         {/* Logo */}
         <div className="text-center mb-10">
-          <div className="inline-flex items-center justify-center w-20 h-20 rounded-full mb-4"
+          <div className="inline-flex items-center justify-center w-20 h-20 rounded-full mb-4 overflow-hidden"
             style={{ background: 'rgba(212,175,55,0.1)', border: '2px solid rgba(212,175,55,0.3)' }}>
-            <Image src="/logo.png" alt="Logitrix Solutions" width={64} height={64} className="shrink-0" />
+            <img
+              src="/logo.png"
+              alt="Logitrix Logo"
+              className="w-12 h-12 object-contain"
+            />
           </div>
           <h1 className="font-cinzel font-bold text-white text-2xl">LOGITRIX ADMIN</h1>
           <p className="font-rajdhani text-accent-dark text-sm mt-1">Secure Admin Panel</p>

@@ -154,12 +154,12 @@ export default function ServicesPage() {
         <div className="container mx-auto px-6 relative z-10 text-center">
           <div className="inline-flex items-center gap-2 mb-4 px-4 py-2 rounded-full"
             style={{ background: 'rgba(212,175,55,0.1)', border: '1px solid rgba(212,175,55,0.3)' }}>
-            <span className="font-rajdhani text-xs tracking-[0.4em] text-gold-dark uppercase">What We Offer</span>
+            <span className="font-inter text-[10px] tracking-[0.4em] text-gold-dark uppercase font-bold">What We Offer</span>
           </div>
-          <h1 className="font-cinzel font-black text-white mb-4" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}>
+          <h1 className="font-inter font-black text-white mb-4 tracking-tight" style={{ fontSize: 'clamp(2.5rem, 6vw, 4rem)' }}>
             Our <span className="gold-text">Services</span>
           </h1>
-          <p className="font-rajdhani text-accent-mid text-xl max-w-2xl mx-auto">
+          <p className="font-inter text-accent-mid text-lg max-w-2xl mx-auto opacity-70">
             End-to-end digital solutions designed to transform your business and drive exceptional growth.
           </p>
         </div>
@@ -168,70 +168,56 @@ export default function ServicesPage() {
       {/* Services */}
       <section className="section-padding" style={{ background: '#232322' }}>
         <div className="container mx-auto px-6">
-          <div className="space-y-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service, i) => (
               <div
                 key={i}
-                className="glass rounded-2xl p-8 md:p-12 gold-glow-hover"
+                className="glass rounded-2xl p-6 flex flex-col gold-glow-hover"
                 style={{ border: '1px solid rgba(212,175,55,0.1)' }}
               >
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                  {/* Left */}
-                  <div>
-                    <div className="text-5xl mb-4">{service.emoji}</div>
-                    <h2 className="font-cinzel font-bold text-white text-2xl mb-3">{service.title}</h2>
-                    <p className="font-rajdhani text-accent-mid leading-relaxed mb-6">{service.description}</p>
-                    <div className="space-y-2 mb-6">
-                      <p className="font-rajdhani text-[10px] tracking-widest text-accent-dark uppercase">Starting From</p>
-                      <p className="font-cinzel font-black text-3xl" style={{ color: service.color }}>{service.price}</p>
-                      <p className="font-rajdhani text-accent-dark text-xs">Timeline: {service.timeline}</p>
-                    </div>
-                    <Link
-                      href={`/contact?service=${encodeURIComponent(service.title)}`}
-                      className="btn-gold inline-flex items-center gap-2 text-sm"
-                    >
-                      Get This Service <ArrowRight size={14} />
-                    </Link>
+                <div className="mb-6 flex justify-between items-start">
+                  <div className="text-4xl">{service.emoji}</div>
+                  <div className="text-right">
+                    <p className="font-inter text-[9px] tracking-widest text-accent-dark uppercase font-bold">Starting From</p>
+                    <p className="font-inter font-black text-xl tracking-tight" style={{ color: service.color }}>{service.price}</p>
                   </div>
+                </div>
 
-                  {/* Middle: Features */}
-                  <div>
-                    <h4 className="font-cinzel text-white text-sm tracking-widest mb-4">WHAT&apos;S INCLUDED</h4>
-                    <ul className="space-y-3">
-                      {service.features.map((f, j) => (
-                        <li key={j} className="flex items-start gap-2 text-sm font-rajdhani text-accent-mid">
-                          <Check size={14} className="mt-0.5 flex-shrink-0" style={{ color: service.color }} />
-                          {f}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                <h2 className="font-inter font-bold text-white text-xl mb-3 tracking-tight">{service.title}</h2>
+                <p className="font-inter text-accent-mid text-sm leading-relaxed mb-6 flex-grow opacity-70">
+                  {service.description}
+                </p>
 
-                  {/* Right: Tech */}
-                  <div>
-                    <h4 className="font-cinzel text-white text-sm tracking-widest mb-4">TECHNOLOGIES</h4>
-                    <div className="flex flex-wrap gap-2 mb-6">
-                      {service.tech.map((tech) => (
-                        <span
-                          key={tech}
-                          className="px-3 py-1.5 rounded-lg text-xs font-rajdhani font-600"
-                          style={{
-                            background: `${service.color}15`,
-                            border: `1px solid ${service.color}33`,
-                            color: service.color,
-                          }}
-                        >
-                          {tech}
-                        </span>
-                      ))}
-                    </div>
-                    <Link
-                      href={`/services/${service.slug}`}
-                      className="font-rajdhani text-sm text-accent-mid hover:text-gold-light transition-colors underline underline-offset-4"
-                    >
-                      Learn more about {service.title} →
-                    </Link>
-                  </div>
+                <div className="mb-6">
+                  <h4 className="font-inter text-white text-[9px] tracking-widest mb-3 opacity-40 font-bold uppercase">WHAT&apos;S INCLUDED</h4>
+                  <ul className="space-y-2">
+                    {service.features.slice(0, 4).map((f, j) => (
+                      <li key={j} className="flex items-start gap-2 text-xs font-inter text-accent-mid">
+                        <Check size={12} className="mt-0.5 flex-shrink-0" style={{ color: service.color }} />
+                        <span className="opacity-80">{f}</span>
+                      </li>
+                    ))}
+                    {service.features.length > 4 && (
+                      <li className="text-[10px] font-inter text-accent-dark italic pl-5 opacity-50">
+                        + {service.features.length - 4} more features
+                      </li>
+                    )}
+                  </ul>
+                </div>
+
+                <div className="mt-auto pt-6 border-t border-white/5 flex flex-col gap-4">
+                  <Link
+                    href={`/contact?service=${encodeURIComponent(service.title)}`}
+                    className="btn-gold w-full justify-center text-[10px] py-3 font-bold tracking-widest"
+                  >
+                    GET THIS SERVICE <ArrowRight size={12} />
+                  </Link>
+                  <Link
+                    href={`/services/${service.slug}`}
+                    className="font-inter text-[10px] font-bold uppercase tracking-widest text-center text-accent-mid hover:text-gold-light transition-colors opacity-60 hover:opacity-100"
+                  >
+                    View Details
+                  </Link>
                 </div>
               </div>
             ))}
@@ -240,20 +226,20 @@ export default function ServicesPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-20" style={{ background: '#1a1a18' }}>
+      <section className="py-24" style={{ background: '#1a1a18' }}>
         <div className="container mx-auto px-6 text-center">
-          <h2 className="font-cinzel font-bold text-white text-3xl mb-4">
+          <h2 className="font-inter font-black text-white text-3xl mb-4 tracking-tight">
             Not Sure Which Service? <span className="gold-text">Let&apos;s Talk.</span>
           </h2>
-          <p className="font-rajdhani text-accent-mid text-lg mb-8 max-w-xl mx-auto">
+          <p className="font-inter text-accent-mid text-lg mb-10 max-w-xl mx-auto opacity-70">
             Book a free 30-minute consultation and we&apos;ll recommend the perfect solution for your business goals.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/contact" className="btn-gold inline-flex items-center gap-2">
+            <Link href="/contact" className="btn-gold inline-flex items-center gap-2 px-10 py-4 text-[11px] font-bold tracking-widest uppercase">
               Free Consultation <ArrowRight size={16} />
             </Link>
             <a href="https://wa.me/923061610701" target="_blank" rel="noopener noreferrer"
-              className="btn-outline-gold inline-flex items-center gap-2">
+              className="btn-outline-gold inline-flex items-center gap-2 px-10 py-4 text-[11px] font-bold tracking-widest uppercase border-white/10 text-white">
               💬 WhatsApp Now
             </a>
           </div>

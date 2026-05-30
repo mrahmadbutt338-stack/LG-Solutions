@@ -98,7 +98,7 @@ export default function Portfolio() {
             <button
               key={f}
               onClick={() => setActive(f)}
-              className={`px-5 py-2 rounded-full text-xs font-cinzel tracking-widest uppercase transition-all duration-300 ${
+              className={`px-5 py-2 rounded-full text-[10px] font-inter tracking-[0.2em] uppercase transition-all duration-300 ${
                 active === f
                   ? 'text-black font-bold'
                   : 'text-accent-mid hover:text-gold-light border border-gold-dark/20 hover:border-gold-dark/50'
@@ -129,7 +129,7 @@ export default function Portfolio() {
                 </span>
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
                   style={{ background: 'rgba(0,0,0,0.6)' }}>
-                  <span className="font-cinzel text-white text-sm tracking-widest">View Project</span>
+                  <span className="font-inter font-bold text-white text-[10px] tracking-widest uppercase">View Project</span>
                 </div>
                 <div className="absolute top-3 right-3">
                   <span className="tag-gold text-[10px]">{project.category}</span>
@@ -138,20 +138,20 @@ export default function Portfolio() {
 
               {/* Content */}
               <div className="p-6">
-                <h3 className="font-cinzel font-bold text-white text-base mb-2">{project.title}</h3>
-                <p className="font-rajdhani text-accent-mid text-sm leading-relaxed mb-4 line-clamp-2">
+                <h3 className="font-inter font-bold text-white text-base mb-2 tracking-tight">{project.title}</h3>
+                <p className="font-inter text-accent-mid text-sm leading-relaxed mb-4 line-clamp-2 opacity-70">
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.tags.map((tag) => (
-                    <span key={tag} className="text-[10px] font-rajdhani text-accent-dark border border-accent-dark/20 px-2 py-0.5 rounded">
+                    <span key={tag} className="text-[9px] font-inter font-bold uppercase tracking-wider text-accent-dark border border-accent-dark/20 px-2 py-1 rounded bg-white/5">
                       {tag}
                     </span>
                   ))}
                 </div>
-                <div className="flex items-center gap-2 pt-3 border-t border-gold-dark/10">
-                  <span className="w-2 h-2 rounded-full bg-green-400 flex-shrink-0" />
-                  <span className="font-rajdhani text-xs text-accent-mid">{project.results}</span>
+                <div className="pt-4 border-t border-white/5 flex items-center justify-between">
+                  <span className="font-inter text-[10px] text-gold-light font-bold uppercase tracking-widest">{project.results}</span>
+                  <span className="text-gold-dark text-xs group-hover:translate-x-1 transition-transform">→</span>
                 </div>
               </div>
             </div>
@@ -159,7 +159,7 @@ export default function Portfolio() {
         </div>
 
         <div className="text-center mt-12">
-          <Link href="/portfolio" className="btn-outline-gold inline-flex items-center gap-2">
+          <Link href="/portfolio" className="btn-outline-gold inline-flex items-center gap-2 text-[11px] font-bold tracking-widest uppercase px-10 py-4 border-white/10 text-white">
             View All Projects <ExternalLink size={14} />
           </Link>
         </div>
@@ -183,20 +183,20 @@ export default function Portfolio() {
             </button>
             <div className="text-5xl mb-4">{modal.emoji}</div>
             <span className="tag-gold text-xs mb-3 inline-block">{modal.category}</span>
-            <h3 className="font-cinzel font-bold text-white text-xl mb-3">{modal.title}</h3>
-            <p className="font-rajdhani text-accent-mid leading-relaxed mb-4">{modal.description}</p>
+            <h3 className="font-inter font-bold text-white text-xl mb-3 tracking-tight">{modal.title}</h3>
+            <p className="font-inter text-accent-mid leading-relaxed mb-4 text-sm opacity-70">{modal.description}</p>
             <div className="flex flex-wrap gap-2 mb-4">
               {modal.tags.map((t) => (
-                <span key={t} className="tag-gold text-xs">{t}</span>
+                <span key={t} className="text-[9px] font-inter font-bold uppercase tracking-wider text-accent-dark border border-accent-dark/20 px-2 py-1 rounded bg-white/5">{t}</span>
               ))}
             </div>
             <div className="glass rounded-xl p-4 mb-6" style={{ border: '1px solid rgba(212,175,55,0.1)' }}>
-              <p className="font-rajdhani text-xs text-accent-dark uppercase tracking-widest mb-1">Result</p>
-              <p className="font-cinzel text-gold-light font-bold">{modal.results}</p>
+              <p className="font-inter text-[10px] text-accent-dark uppercase tracking-widest mb-1 font-bold opacity-60">Result</p>
+              <p className="font-inter text-gold-light font-bold text-sm uppercase tracking-widest">{modal.results}</p>
             </div>
             <div className="flex gap-3">
               <Link href={`/portfolio/${modal.slug}`}
-                className="btn-gold flex-1 text-center text-xs py-3">View Case Study</Link>
+                className="btn-gold flex-1 text-center text-[10px] font-bold tracking-widest uppercase py-4">View Case Study</Link>
             </div>
           </div>
         </div>

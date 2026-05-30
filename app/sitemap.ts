@@ -5,7 +5,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://logitrixsolutions.c
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
     { url: siteUrl, priority: 1.0 },
-    { url: `${siteUrl}/about`, priority: 0.9 },
+    { url: `${siteUrl}/about-us`, priority: 0.9 },
     { url: `${siteUrl}/services`, priority: 0.9 },
     { url: `${siteUrl}/portfolio`, priority: 0.8 },
     { url: `${siteUrl}/pricing`, priority: 0.8 },

@@ -47,7 +47,7 @@ export default function Cursor() {
       dot.classList.remove('scale-0');
     };
 
-    const interactives = document.querySelectorAll('a, button, [role="button"], input, textarea');
+    const interactives = document.querySelectorAll('a, button, [role="button"], input, textarea, .glass');
     interactives.forEach((el) => {
       el.addEventListener('mouseenter', onMouseEnterInteractive);
       el.addEventListener('mouseleave', onMouseLeaveInteractive);

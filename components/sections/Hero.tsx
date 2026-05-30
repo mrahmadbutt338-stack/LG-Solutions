@@ -153,31 +153,40 @@ export default function Hero() {
           <span className="font-rajdhani text-xs tracking-[0.3em] text-accent-mid uppercase">System Online • Ready for Projects</span>
         </motion.div>
 
+        {/* Badge */}
+        <motion.div
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
+          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-8 relative group cursor-default overflow-hidden"
+          style={{
+            background: 'rgba(212,175,55,0.03)',
+            border: '1px solid rgba(212,175,55,0.2)',
+            backdropFilter: 'blur(10px)'
+          }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
+          <span className="w-1.5 h-1.5 rounded-full bg-green-500 shadow-[0_0_10px_#22c55e]" />
+          <span className="font-inter text-[10px] tracking-[0.2em] text-accent-mid uppercase font-semibold">Ready for New Projects</span>
+        </motion.div>
+
         {/* Main heading */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.9, filter: 'blur(10px)' }}
-          animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }}
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.4, ease: "easeOut" }}
-          className="relative"
+          className="relative mb-6"
         >
-          <h1 className="font-cinzel font-black text-white mb-0 leading-none relative z-10 drop-shadow-[0_0_30px_rgba(255,255,255,0.1)]"
-            style={{ fontSize: 'clamp(3rem, 9vw, 8rem)', letterSpacing: '-0.02em' }}>
-            LOGITRIX
-          </h1>
-          <h1 className="font-cinzel font-bold mb-6 leading-none relative z-10"
-            style={{
-              fontSize: 'clamp(1.5rem, 5.5vw, 5rem)',
-              letterSpacing: '0.35em',
-              background: 'linear-gradient(to right, #b8860b 0%, #ffd700 30%, #fff 50%, #ffd700 70%, #d4af37 100%)',
-              backgroundSize: '200% auto',
+          <h1 className="font-inter font-bold text-white leading-[1.2] tracking-tight"
+            style={{ 
+              fontSize: 'clamp(2rem, 6vw, 4.5rem)',
+              background: 'linear-gradient(to bottom, #fff 50%, rgba(255,255,255,0.8) 100%)',
               WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text',
-              textShadow: '0 0 40px rgba(212,175,55,0.4)',
-              animation: 'shine 5s linear infinite'
+              WebkitTextFillColor: 'transparent'
             }}>
-            SOLUTIONS
+            LOGITRIX SOLUTIONS
           </h1>
+          <div className="h-[1px] w-24 bg-gradient-to-r from-transparent via-gold-dark/40 to-transparent mx-auto mt-4" />
         </motion.div>
 
         {/* Tagline with typewriter */}
@@ -185,9 +194,9 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.8 }}
-          className="font-rajdhani text-xl md:text-2xl text-accent-mid mb-8 h-8 flex items-center justify-center gap-2"
+          className="font-inter text-base md:text-lg text-gold-light/90 mb-8 h-8 flex items-center justify-center gap-2 font-semibold tracking-wide"
         >
-          <span className="text-green-500 opacity-70">$&gt;</span> <TypewriterText texts={TAGLINES} />
+          <TypewriterText texts={TAGLINES} />
         </motion.div>
 
         {/* Subtitle */}
@@ -195,9 +204,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1 }}
-          className="font-rajdhani text-accent-dark text-base md:text-lg max-w-xl mb-12 leading-relaxed"
+          className="font-inter text-accent-mid text-base md:text-lg max-w-2xl mb-12 leading-relaxed opacity-70 font-medium"
         >
-          Pakistan&apos;s premium digital agency. We engineer cutting-edge web apps, robust mobile architectures, and intelligent AI-driven automations.
+          We engineer cutting-edge web apps, robust mobile architectures, and intelligent AI-driven automations. Pakistan&apos;s premium digital agency for modern brands.
         </motion.p>
 
         {/* CTA Buttons */}
@@ -205,14 +214,13 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.2 }}
-          className="flex flex-col sm:flex-row items-center gap-6 mb-20"
+          className="flex flex-col sm:flex-row items-center gap-5 mb-24"
         >
-          <Link href="/contact" className="btn-gold text-sm px-10 py-4 flex items-center gap-3 group relative overflow-hidden">
-            <span className="relative z-10 flex items-center gap-2">Initialize Project <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" /></span>
-            <div className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity" />
+          <Link href="/contact" className="btn-gold text-[12px] px-12 py-4 flex items-center gap-3 group relative overflow-hidden font-bold tracking-widest shadow-[0_10px_30px_rgba(212,175,55,0.15)]">
+            INITIALIZE PROJECT <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
           </Link>
-          <Link href="/portfolio" className="btn-outline-gold text-sm px-10 py-4 group hover:bg-[rgba(212,175,55,0.05)] transition-colors">
-            Access Portfolio
+          <Link href="/portfolio" className="btn-outline-gold text-[12px] px-12 py-4 font-bold tracking-widest hover:bg-white/5 transition-all border-white/10 text-white backdrop-blur-sm">
+            OUR PORTFOLIO
           </Link>
         </motion.div>
 
@@ -221,14 +229,15 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.4 }}
-          className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-16 relative before:absolute before:inset-0 before:bg-gradient-to-r before:from-transparent before:via-[rgba(212,175,55,0.1)] before:to-transparent before:h-[1px] before:-top-8"
+          className="flex flex-wrap justify-center gap-8 md:gap-16 relative pt-12 border-t border-white/5 w-full max-w-5xl"
         >
           {stats.map((stat, i) => (
-            <div key={i} className="text-center group">
-              <div className="font-cinzel font-black text-4xl md:text-5xl mb-2 drop-shadow-[0_0_15px_rgba(255,215,0,0.3)] transition-transform group-hover:scale-110" style={{ color: '#ffd700' }}>
+            <div key={i} className="text-center group flex-1 min-w-[120px] relative">
+              {i !== 0 && <div className="hidden md:block absolute left-[-32px] top-1/2 -translate-y-1/2 h-8 w-[1px] bg-white/5" />}
+              <div className="font-inter font-bold text-3xl md:text-4xl mb-1 transition-transform group-hover:scale-105" style={{ color: '#ffd700' }}>
                 <AnimatedCounter value={stat.value} suffix={stat.suffix} />
               </div>
-              <div className="font-rajdhani text-[11px] tracking-[0.2em] text-accent-dark uppercase group-hover:text-accent-mid transition-colors">{stat.label}</div>
+              <div className="font-inter text-[9px] tracking-[0.25em] text-accent-dark uppercase font-bold opacity-60 group-hover:opacity-100 transition-opacity">{stat.label}</div>
             </div>
           ))}
         </motion.div>

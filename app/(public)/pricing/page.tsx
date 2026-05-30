@@ -43,10 +43,10 @@ export default function PricingPage() {
           }}
         />
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h1 className="font-cinzel font-black text-white mb-4" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}>
+          <h1 className="font-inter font-black text-white mb-4 tracking-tight" style={{ fontSize: 'clamp(2.5rem, 6vw, 4rem)' }}>
             Simple <span className="gold-text">Pricing</span>
           </h1>
-          <p className="font-rajdhani text-accent-mid text-xl max-w-2xl mx-auto">
+          <p className="font-inter text-accent-mid text-lg max-w-2xl mx-auto opacity-70">
             Transparent, flexible pricing with no hidden fees. Scale up or down as your business grows.
           </p>
         </div>
@@ -59,8 +59,8 @@ export default function PricingPage() {
       <section className="section-padding" style={{ background: '#232322' }}>
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
-            <h2 className="font-cinzel font-bold text-white text-3xl mb-4">Add-On <span className="gold-text">Services</span></h2>
-            <p className="font-rajdhani text-accent-mid">Enhance any plan with these optional extras.</p>
+            <h2 className="font-inter font-black text-white text-3xl mb-4 tracking-tight uppercase tracking-wider">Add-On <span className="gold-text">Services</span></h2>
+            <p className="font-inter text-accent-mid opacity-70 text-sm">Enhance any plan with these optional extras.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {addons.map((addon, i) => (
@@ -68,9 +68,9 @@ export default function PricingPage() {
                 style={{ border: '1px solid rgba(212,175,55,0.1)' }}>
                 <div className="flex items-start gap-2">
                   <Check size={14} className="mt-0.5 flex-shrink-0" style={{ color: '#d4af37' }} />
-                  <span className="font-rajdhani text-accent-mid text-sm">{addon.name}</span>
+                  <span className="font-inter text-accent-mid text-[13px] font-medium opacity-80">{addon.name}</span>
                 </div>
-                <span className="font-cinzel font-bold text-gold-dark text-xs whitespace-nowrap">{addon.price}</span>
+                <span className="font-inter font-black text-gold-dark text-[10px] tracking-widest uppercase whitespace-nowrap">{addon.price}</span>
               </div>
             ))}
           </div>
@@ -81,13 +81,13 @@ export default function PricingPage() {
       <section className="section-padding" style={{ background: '#1a1a18' }}>
         <div className="container mx-auto px-6 max-w-3xl">
           <div className="text-center mb-12">
-            <h2 className="font-cinzel font-bold text-white text-3xl mb-4">Pricing <span className="gold-text">FAQs</span></h2>
+            <h2 className="font-inter font-black text-white text-3xl mb-4 tracking-tight uppercase tracking-wider">Pricing <span className="gold-text">FAQs</span></h2>
           </div>
           <div className="space-y-4">
             {faqs.map((faq, i) => (
               <div key={i} className="glass rounded-xl p-6" style={{ border: '1px solid rgba(212,175,55,0.1)' }}>
-                <h4 className="font-cinzel font-bold text-white mb-2 text-sm">{faq.q}</h4>
-                <p className="font-rajdhani text-accent-mid text-sm leading-relaxed">{faq.a}</p>
+                <h4 className="font-inter font-bold text-white mb-2 text-sm tracking-tight uppercase tracking-wide opacity-90">{faq.q}</h4>
+                <p className="font-inter text-accent-mid text-xs leading-relaxed opacity-60">{faq.a}</p>
               </div>
             ))}
           </div>
@@ -95,15 +95,15 @@ export default function PricingPage() {
       </section>
 
       {/* Custom Quote */}
-      <section className="py-16" style={{ background: '#232322' }}>
+      <section className="py-24" style={{ background: '#232322' }}>
         <div className="container mx-auto px-6 text-center">
-          <h2 className="font-cinzel font-bold text-white text-3xl mb-4">
+          <h2 className="font-inter font-black text-white text-3xl mb-4 tracking-tight uppercase tracking-wider">
             Need a <span className="gold-text">Custom Quote?</span>
           </h2>
-          <p className="font-rajdhani text-accent-mid text-lg mb-8 max-w-xl mx-auto">
+          <p className="font-inter text-accent-mid text-lg mb-10 max-w-xl mx-auto opacity-70">
             Every business is unique. Tell us what you need and we&apos;ll craft a custom proposal within 24 hours.
           </p>
-          <Link href="/contact" className="btn-gold inline-flex items-center gap-2 text-base px-10 py-4">
+          <Link href="/contact" className="btn-gold inline-flex items-center gap-2 text-[11px] font-bold tracking-widest uppercase px-12 py-4">
             Get Custom Quote
           </Link>
         </div>

@@ -45,14 +45,14 @@ export default function Process() {
                   }}
                 >
                   <span className="text-2xl mb-0.5">{step.icon}</span>
-                  <span className="font-cinzel font-bold text-xs" style={{ color: '#ffd700' }}>{step.num}</span>
+                  <span className="font-inter font-black text-[10px]" style={{ color: '#ffd700' }}>{step.num}</span>
                   <div className="absolute inset-0 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                     style={{ background: 'radial-gradient(circle, rgba(212,175,55,0.15), transparent)' }}
                   />
                 </div>
 
-                <h4 className="font-cinzel font-bold text-white text-sm mb-2">{step.title}</h4>
-                <p className="font-rajdhani text-accent-dark text-xs leading-relaxed">{step.desc}</p>
+                <h4 className="font-inter font-bold text-white text-sm mb-2 tracking-tight uppercase tracking-wider">{step.title}</h4>
+                <p className="font-inter text-accent-dark text-[11px] leading-relaxed opacity-70">{step.desc}</p>
               </div>
             ))}
           </div>

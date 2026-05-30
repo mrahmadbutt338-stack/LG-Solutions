@@ -5,7 +5,7 @@ import { FaWhatsapp, FaFacebookF, FaInstagram, FaLinkedinIn, FaTiktok } from 're
 
 const footerLinks = {
   company: [
-    { href: '/about', label: 'About Us' },
+    { href: '/about-us', label: 'About Us' },
     { href: '/portfolio', label: 'Our Work' },
     { href: '/blog', label: 'Blog' },
     { href: '/careers', label: 'Careers' },
@@ -47,35 +47,39 @@ export default function Footer() {
             {/* Brand */}
             <div className="lg:col-span-2">
               <Link href="/" className="flex items-center gap-3 mb-6">
-                <div className="w-12 h-12 rounded-full flex items-center justify-center border border-gold-dark/30"
+                <div className="w-12 h-12 rounded-full flex items-center justify-center border border-gold-dark/30 overflow-hidden"
                   style={{ background: 'radial-gradient(circle, rgba(212,175,55,0.2), transparent)' }}>
-                  <Image src="/logo.png" alt="Logitrix Solutions" width={48} height={48} className="shrink-0" />
+                  <img
+                    src="/logo.png"
+                    alt="Logitrix Logo"
+                    className="w-8 h-8 object-contain"
+                  />
                 </div>
                 <div>
-                  <div className="font-cinzel font-bold text-white tracking-widest">LOGITRIX</div>
-                  <div className="font-rajdhani text-[10px] tracking-[0.3em] text-accent-mid uppercase">Solutions</div>
+                  <div className="font-inter font-black text-white tracking-tight">LOGITRIX</div>
+                  <div className="font-inter text-[9px] tracking-[0.3em] text-accent-mid uppercase font-bold">Solutions</div>
                 </div>
               </Link>
-              <p className="text-accent-mid font-rajdhani leading-relaxed mb-6 text-sm">
+              <p className="text-accent-mid font-inter leading-relaxed mb-6 text-sm opacity-70">
                 Pakistan&apos;s premier digital agency specializing in web development, AI automation, and SAAS solutions. We transform ideas into powerful digital experiences.
               </p>
-              <p className="font-cinzel text-sm text-gold-dark italic mb-6">
+              <p className="font-inter text-xs text-gold-dark italic mb-6 font-medium">
                 &ldquo;We Build. We Automate. We Scale.&rdquo;
               </p>
 
               {/* Contact */}
               <div className="space-y-3">
                 <a href="tel:+923061610701"
-                  className="flex items-center gap-2 text-accent-mid hover:text-gold-light transition-colors text-sm font-rajdhani">
+                  className="flex items-center gap-2 text-accent-mid hover:text-gold-light transition-colors text-sm font-inter">
                   <Phone size={14} style={{ color: '#d4af37' }} />
                   +92 306 161 0701
                 </a>
                 <a href="mailto:logitrixsolutions@gmail.com"
-                  className="flex items-center gap-2 text-accent-mid hover:text-gold-light transition-colors text-sm font-rajdhani">
+                  className="flex items-center gap-2 text-accent-mid hover:text-gold-light transition-colors text-sm font-inter">
                   <Mail size={14} style={{ color: '#d4af37' }} />
                   logitrixsolutions@gmail.com
                 </a>
-                <div className="flex items-center gap-2 text-accent-mid text-sm font-rajdhani">
+                <div className="flex items-center gap-2 text-accent-mid text-sm font-inter opacity-70">
                   <MapPin size={14} style={{ color: '#d4af37' }} />
                   Pakistan
                 </div>
@@ -107,12 +111,12 @@ export default function Footer() {
 
             {/* Company Links */}
             <div>
-              <h4 className="font-cinzel text-white text-sm tracking-widest mb-6">COMPANY</h4>
+              <h4 className="font-inter text-white text-xs tracking-[0.2em] font-bold mb-6 uppercase opacity-50">COMPANY</h4>
               <ul className="space-y-3">
                 {footerLinks.company.map((link) => (
                   <li key={link.href}>
                     <Link href={link.href}
-                      className="text-accent-mid hover:text-gold-light transition-colors font-rajdhani text-sm flex items-center gap-1 group">
+                      className="text-accent-mid hover:text-gold-light transition-colors font-inter text-sm flex items-center gap-1 group opacity-80 hover:opacity-100">
                       <span className="w-0 group-hover:w-3 overflow-hidden transition-all duration-300 text-gold-dark">›</span>
                       {link.label}
                     </Link>
@@ -123,12 +127,12 @@ export default function Footer() {
 
             {/* Services Links */}
             <div>
-              <h4 className="font-cinzel text-white text-sm tracking-widest mb-6">SERVICES</h4>
+              <h4 className="font-inter text-white text-xs tracking-[0.2em] font-bold mb-6 uppercase opacity-50">SERVICES</h4>
               <ul className="space-y-3">
                 {footerLinks.services.map((link) => (
                   <li key={link.href}>
                     <Link href={link.href}
-                      className="text-accent-mid hover:text-gold-light transition-colors font-rajdhani text-sm flex items-center gap-1 group">
+                      className="text-accent-mid hover:text-gold-light transition-colors font-inter text-sm flex items-center gap-1 group opacity-80 hover:opacity-100">
                       <span className="w-0 group-hover:w-3 overflow-hidden transition-all duration-300 text-gold-dark">›</span>
                       {link.label}
                     </Link>
@@ -139,12 +143,12 @@ export default function Footer() {
 
             {/* Legal */}
             <div>
-              <h4 className="font-cinzel text-white text-sm tracking-widest mb-6">LEGAL</h4>
+              <h4 className="font-inter text-white text-xs tracking-[0.2em] font-bold mb-6 uppercase opacity-50">LEGAL</h4>
               <ul className="space-y-3">
                 {footerLinks.legal.map((link) => (
                   <li key={link.href}>
                     <Link href={link.href}
-                      className="text-accent-mid hover:text-gold-light transition-colors font-rajdhani text-sm flex items-center gap-1 group">
+                      className="text-accent-mid hover:text-gold-light transition-colors font-inter text-sm flex items-center gap-1 group opacity-80 hover:opacity-100">
                       <span className="w-0 group-hover:w-3 overflow-hidden transition-all duration-300 text-gold-dark">›</span>
                       {link.label}
                     </Link>
@@ -154,7 +158,7 @@ export default function Footer() {
 
               {/* Newsletter mini */}
               <div className="mt-8">
-                <h5 className="font-cinzel text-white text-xs tracking-widest mb-3">NEWSLETTER</h5>
+                <h5 className="font-inter text-white text-xs tracking-[0.2em] font-bold mb-3 uppercase opacity-50">NEWSLETTER</h5>
                 <a href="/contact" className="btn-outline-gold text-xs py-2 px-4 w-full text-center block">
                   Subscribe
                 </a>

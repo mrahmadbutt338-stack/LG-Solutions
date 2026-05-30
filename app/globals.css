@@ -30,7 +30,7 @@ html {
 body {
   background-color: #232322;
   color: #c0c0c0;
-  font-family: 'Rajdhani', sans-serif;
+  font-family: 'Inter', sans-serif;
   overflow-x: hidden;
 }
 
@@ -54,7 +54,7 @@ body {
 
 /* Typography */
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Cinzel', serif;
+  font-family: 'Inter', sans-serif;
   color: #ffffff;
 }
 
@@ -195,7 +195,7 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: 8px;
   padding: 14px 18px;
   color: #fff;
-  font-family: 'Rajdhani', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 16px;
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
   width: 100%;
@@ -213,7 +213,7 @@ h1, h2, h3, h4, h5, h6 {
 .btn-gold {
   background: linear-gradient(135deg, #b8860b, #ffd700);
   color: #000;
-  font-family: 'Cinzel', serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 700;
   letter-spacing: 0.1em;
   padding: 14px 32px;
@@ -251,14 +251,14 @@ h1, h2, h3, h4, h5, h6 {
   background: transparent;
   border: 1px solid rgba(212, 175, 55, 0.5);
   color: #d4af37;
-  font-family: 'Cinzel', serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 600;
   letter-spacing: 0.1em;
   padding: 14px 32px;
   border-radius: 8px;
   cursor: pointer;
   transition: all 0.3s ease;
-  display: inline-flex;
+  display: inline-flex; 
   align-items: center;
   gap: 8px;
   text-transform: uppercase;
@@ -290,7 +290,7 @@ h1, h2, h3, h4, h5, h6 {
   padding: 4px 12px;
   border-radius: 20px;
   font-size: 12px;
-  font-family: 'Rajdhani', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 600;
   letter-spacing: 0.05em;
 }

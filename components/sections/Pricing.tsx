@@ -85,7 +85,7 @@ export default function Pricing() {
 
         {/* Toggle */}
         <div className="flex items-center justify-center gap-4 mb-14">
-          <span className={`font-rajdhani text-sm ${!yearly ? 'text-white' : 'text-accent-dark'}`}>Monthly</span>
+          <span className={`font-inter text-[11px] font-bold uppercase tracking-wider ${!yearly ? 'text-white' : 'text-accent-dark'}`}>Monthly</span>
           <button
             onClick={() => setYearly(!yearly)}
             className="relative w-14 h-7 rounded-full transition-all duration-300"
@@ -96,8 +96,8 @@ export default function Pricing() {
               style={{ left: yearly ? '30px' : '4px' }}
             />
           </button>
-          <span className={`font-rajdhani text-sm ${yearly ? 'text-white' : 'text-accent-dark'}`}>
-            Yearly <span className="text-green-400 text-xs">(Save 20%)</span>
+          <span className={`font-inter text-[11px] font-bold uppercase tracking-wider ${yearly ? 'text-white' : 'text-accent-dark'}`}>
+            Yearly <span className="text-green-400 text-[10px]">(Save 20%)</span>
           </span>
         </div>
 
@@ -114,7 +114,7 @@ export default function Pricing() {
             >
               {plan.popular && (
                 <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-                  <div className="flex items-center gap-1 px-4 py-1.5 rounded-full text-xs font-cinzel tracking-widest font-bold text-black"
+                  <div className="flex items-center gap-1 px-4 py-1.5 rounded-full text-[9px] font-inter tracking-[0.2em] font-bold text-black uppercase"
                     style={{ background: 'linear-gradient(135deg, #b8860b, #ffd700)' }}>
                     <Star size={10} fill="black" /> Most Popular
                   </div>
@@ -123,23 +123,23 @@ export default function Pricing() {
 
               {/* Header */}
               <div className="text-3xl mb-4">{plan.icon}</div>
-              <h3 className="font-cinzel font-bold text-white text-xl mb-2">{plan.name}</h3>
-              <p className="font-rajdhani text-accent-mid text-sm mb-6">{plan.description}</p>
+              <h3 className="font-inter font-bold text-white text-xl mb-2 tracking-tight">{plan.name}</h3>
+              <p className="font-inter text-accent-mid text-sm mb-6 opacity-70 leading-relaxed">{plan.description}</p>
 
               {/* Price */}
               <div className="mb-8">
                 {plan.monthlyPrice ? (
                   <div className="flex items-baseline gap-2">
-                    <span className="font-cinzel font-black text-4xl" style={{ color: plan.color }}>
+                    <span className="font-inter font-black text-4xl tracking-tighter" style={{ color: plan.color }}>
                       ${yearly ? Math.round(plan.monthlyPrice * 0.8) : plan.monthlyPrice}
                     </span>
-                    <span className="font-rajdhani text-accent-dark text-sm">/month</span>
+                    <span className="font-inter text-accent-dark text-xs uppercase font-bold tracking-widest opacity-60">/month</span>
                   </div>
                 ) : (
-                  <span className="font-cinzel font-black text-4xl" style={{ color: plan.color }}>Custom</span>
+                  <span className="font-inter font-black text-4xl tracking-tighter" style={{ color: plan.color }}>Custom</span>
                 )}
                 {yearly && plan.monthlyPrice && (
-                  <p className="text-green-400 text-xs font-rajdhani mt-1">
+                  <p className="text-green-400 text-[10px] font-inter font-bold uppercase tracking-wider mt-2">
                     Save ${Math.round(plan.monthlyPrice * 0.2 * 12)}/year
                   </p>
                 )}
@@ -148,31 +148,25 @@ export default function Pricing() {
               {/* Features */}
               <ul className="space-y-3 mb-8">
                 {plan.features.map((f) => (
-                  <li key={f} className="flex items-start gap-2 text-sm font-rajdhani text-accent-mid">
+                  <li key={f} className="flex items-start gap-3 text-xs font-inter text-accent-mid">
                     <Check size={14} className="mt-0.5 flex-shrink-0" style={{ color: plan.color }} />
-                    {f}
+                    <span className="opacity-80">{f}</span>
+                  </li>
+                ))}
+                {plan.notIncluded.map((f) => (
+                  <li key={f} className="flex items-start gap-3 text-xs font-inter text-accent-dark opacity-30 line-through decoration-1">
+                    <Check size={14} className="mt-0.5 flex-shrink-0" />
+                    <span>{f}</span>
                   </li>
                 ))}
               </ul>
 
-              {/* CTA */}
-              {plan.popular ? (
-                <Link href="/contact?plan=professional"
-                  className="btn-gold w-full text-center block text-sm">
-                  Get Started
-                </Link>
-              ) : plan.monthlyPrice ? (
-                <Link href="/contact?plan=starter"
-                  className="btn-outline-gold w-full text-center block text-sm">
-                  Choose Starter
-                </Link>
-              ) : (
-                <Link href="/contact?plan=enterprise"
-                  className="w-full text-center block text-sm font-cinzel tracking-widest py-3 px-6 rounded-lg transition-all"
-                  style={{ background: 'rgba(205,127,50,0.15)', border: '1px solid rgba(205,127,50,0.3)', color: '#cd7f32' }}>
-                  Contact Us
-                </Link>
-              )}
+              <Link
+                href={`/contact?plan=${plan.name}`}
+                className={plan.popular ? 'btn-gold w-full justify-center text-[10px] py-4 font-bold tracking-[0.2em]' : 'btn-outline-gold w-full justify-center text-[10px] py-4 font-bold tracking-[0.2em] border-white/10 text-white'}
+              >
+                CHOOSE {plan.name.toUpperCase()}
+              </Link>
             </div>
           ))}
         </div>

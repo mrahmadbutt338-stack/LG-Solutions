@@ -67,6 +67,14 @@ export function organizationSchema() {
     url: siteUrl,
     logo: `${siteUrl}/logo.png`,
     description: 'Premium SAAS-based digital agency — We Build. We Automate. We Scale.',
+    founder: {
+      '@type': 'Person',
+      name: 'Madha Arif',
+    },
+    ceo: {
+      '@type': 'Person',
+      name: 'Madha Arif',
+    },
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: '+92-306-161-0701',

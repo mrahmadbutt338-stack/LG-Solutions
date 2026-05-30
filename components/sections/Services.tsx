@@ -85,7 +85,7 @@ export default function Services() {
         </div>
 
         <div className="text-center mt-14">
-          <Link href="/services" className="btn-gold inline-flex items-center gap-2">
+          <Link href="/services" className="btn-gold inline-flex items-center gap-2 text-[11px] font-bold tracking-widest uppercase px-10 py-4">
             Explore All Services <ArrowRight size={16} />
           </Link>
         </div>
@@ -132,13 +132,13 @@ function ServiceCard({ service, index }: { service: typeof services[0]; index: n
       </div>
 
       {/* Content */}
-      <h3 className="font-cinzel font-bold text-white text-lg mb-3">{service.title}</h3>
-      <p className="font-rajdhani text-accent-mid text-sm leading-relaxed mb-5">{service.description}</p>
+      <h3 className="font-inter font-bold text-white text-lg mb-3 tracking-tight uppercase tracking-wider">{service.title}</h3>
+      <p className="font-inter text-accent-mid text-sm leading-relaxed mb-5 opacity-70">{service.description}</p>
 
       {/* Features */}
       <ul className="space-y-2 mb-5">
         {service.features.map((f, j) => (
-          <li key={j} className="flex items-center gap-2 text-xs font-rajdhani text-accent-mid">
+          <li key={j} className="flex items-center gap-2 text-[11px] font-inter text-accent-mid opacity-80">
             <span className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ background: '#d4af37' }} />
             {f}
           </li>
@@ -146,14 +146,14 @@ function ServiceCard({ service, index }: { service: typeof services[0]; index: n
       </ul>
 
       {/* Tech stack */}
-      <p className="text-[10px] font-rajdhani tracking-widest text-accent-dark uppercase border-t border-gold-dark/10 pt-4 mb-5">
+      <p className="text-[9px] font-inter font-bold tracking-[0.2em] text-accent-dark uppercase border-t border-gold-dark/10 pt-4 mb-5 opacity-60">
         {service.tech}
       </p>
 
       {/* CTA */}
       <Link
         href={`/services/${service.slug}`}
-        className="flex items-center gap-2 text-xs font-cinzel tracking-widest text-gold-dark hover:text-gold-light transition-colors group/link"
+        className="flex items-center gap-2 text-[10px] font-inter font-bold tracking-widest text-gold-dark hover:text-gold-light transition-colors group/link uppercase"
       >
         Learn More
         <ArrowRight size={12} className="transition-transform group-hover/link:translate-x-1" />

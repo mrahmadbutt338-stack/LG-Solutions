@@ -32,9 +32,13 @@ export default function AdminSidebar({ user }: SidebarProps) {
       {/* Logo */}
       <div className="p-6 border-b border-gold-dark/10">
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-full flex items-center justify-center"
+          <div className="w-9 h-9 rounded-full flex items-center justify-center overflow-hidden"
             style={{ background: 'rgba(212,175,55,0.15)', border: '1px solid rgba(212,175,55,0.3)' }}>
-            <Image src="/logo.png" alt="Logitrix Solutions" width={36} height={36} className="shrink-0" />
+            <img
+              src="/logo.png"
+              alt="Logitrix Logo"
+              className="w-6 h-6 object-contain"
+            />
           </div>
           <div>
             <p className="font-cinzel font-bold text-white text-sm">LOGITRIX</p>

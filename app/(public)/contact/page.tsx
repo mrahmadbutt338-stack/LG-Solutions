@@ -26,12 +26,12 @@ export default function ContactPage() {
           <div className="inline-flex items-center gap-2 mb-4 px-4 py-2 rounded-full"
             style={{ background: 'rgba(212,175,55,0.1)', border: '1px solid rgba(212,175,55,0.3)' }}>
             <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-            <span className="font-rajdhani text-xs tracking-[0.4em] text-accent-mid uppercase">We reply within 2 hours</span>
+            <span className="font-inter text-[10px] tracking-[0.4em] text-accent-mid uppercase font-bold">We reply within 2 hours</span>
           </div>
-          <h1 className="font-cinzel font-black text-white mb-4" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}>
+          <h1 className="font-inter font-black text-white mb-4 tracking-tight" style={{ fontSize: 'clamp(2.5rem, 6vw, 4rem)' }}>
             Get In <span className="gold-text">Touch</span>
           </h1>
-          <p className="font-rajdhani text-accent-mid text-xl max-w-2xl mx-auto">
+          <p className="font-inter text-accent-mid text-lg max-w-2xl mx-auto opacity-70">
             Ready to start your project? We&apos;d love to hear about it. Drop us a message or reach out directly.
           </p>
         </div>

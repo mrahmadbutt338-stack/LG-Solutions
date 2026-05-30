@@ -206,37 +206,37 @@ export default function ServiceDetailPage({ params }: { params: { slug: string }
           }}
         />
         <div className="container mx-auto px-6 relative z-10">
-          <Link href="/services" className="inline-flex items-center gap-2 text-accent-mid hover:text-gold-light transition-colors mb-8 font-rajdhani text-sm">
+          <Link href="/services" className="inline-flex items-center gap-2 text-accent-mid hover:text-gold-light transition-colors mb-8 font-inter text-[10px] font-bold uppercase tracking-widest opacity-60">
             <ArrowLeft size={14} /> Back to All Services
           </Link>
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
             <div className="max-w-2xl">
               <div className="text-5xl mb-6">{service.icon}</div>
-              <h1 className="font-cinzel font-black text-white mb-6" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>
+              <h1 className="font-inter font-black text-white mb-6 tracking-tight uppercase" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}>
                 {service.title.split(' ')[0]} <span className="gold-text">{service.title.split(' ').slice(1).join(' ')}</span>
               </h1>
-              <p className="font-rajdhani text-accent-mid text-xl leading-relaxed">
+              <p className="font-inter text-accent-mid text-lg leading-relaxed opacity-70">
                 {service.description}
               </p>
             </div>
             <div className="glass rounded-2xl p-8 lg:w-80" style={{ border: '1px solid rgba(212,175,55,0.2)' }}>
-              <p className="font-rajdhani text-xs tracking-widest text-accent-dark uppercase mb-2">Starting From</p>
-              <p className="font-cinzel font-black text-4xl mb-4" style={{ color: service.color }}>{service.price}</p>
+              <p className="font-inter text-[10px] tracking-widest text-accent-dark uppercase mb-2 font-bold opacity-60">Starting From</p>
+              <p className="font-inter font-black text-4xl mb-4 tracking-tighter" style={{ color: service.color }}>{service.price}</p>
               <div className="space-y-4 mb-6">
-                <div className="flex justify-between text-sm font-rajdhani">
+                <div className="flex justify-between text-[11px] font-inter uppercase tracking-wider font-bold">
                   <span className="text-accent-dark">Timeline</span>
                   <span className="text-white">{service.timeline}</span>
                 </div>
-                <div className="flex justify-between text-sm font-rajdhani">
+                <div className="flex justify-between text-[11px] font-inter uppercase tracking-wider font-bold">
                   <span className="text-accent-dark">Revisions</span>
                   <span className="text-white">Unlimited</span>
                 </div>
-                <div className="flex justify-between text-sm font-rajdhani">
+                <div className="flex justify-between text-[11px] font-inter uppercase tracking-wider font-bold">
                   <span className="text-accent-dark">Support</span>
                   <span className="text-white">3 Months</span>
                 </div>
               </div>
-              <Link href={`/contact?service=${encodeURIComponent(service.title)}`} className="btn-gold w-full text-center block text-sm">
+              <Link href={`/contact?service=${encodeURIComponent(service.title)}`} className="btn-gold w-full text-center block text-[10px] py-4 font-bold tracking-widest uppercase">
                 Get Started
               </Link>
             </div>
@@ -249,13 +249,13 @@ export default function ServiceDetailPage({ params }: { params: { slug: string }
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
-              <h2 className="font-cinzel font-bold text-white text-3xl mb-6">Service <span className="gold-text">Overview</span></h2>
-              <p className="font-rajdhani text-accent-mid text-lg leading-relaxed mb-8">
+              <h2 className="font-inter font-black text-white text-3xl mb-6 tracking-tight uppercase">Service <span className="gold-text">Overview</span></h2>
+              <p className="font-inter text-accent-mid text-lg leading-relaxed mb-8 opacity-70">
                 {service.fullDescription}
               </p>
               <div className="grid grid-cols-2 gap-4">
                 {service.tech.map((t) => (
-                  <div key={t} className="flex items-center gap-2 text-accent-mid font-rajdhani">
+                  <div key={t} className="flex items-center gap-2 text-accent-mid font-inter text-sm font-bold uppercase tracking-wider opacity-60">
                     <span className="w-1.5 h-1.5 rounded-full" style={{ background: service.color }} />
                     {t}
                   </div>
@@ -264,9 +264,9 @@ export default function ServiceDetailPage({ params }: { params: { slug: string }
             </div>
             <div className="space-y-4">
               {service.features.map((f, i) => (
-                <div key={i} className="glass rounded-xl p-5 flex items-start gap-4 gold-glow-hover" style={{ border: '1px solid rgba(212,175,55,0.1)' }}>
+                <div key={i} className="glass rounded-xl p-5 flex items-start gap-4 gold-glow-hover transition-all duration-300" style={{ border: '1px solid rgba(212,175,55,0.1)' }}>
                   <Check size={18} className="mt-0.5 flex-shrink-0" style={{ color: service.color }} />
-                  <span className="font-rajdhani text-white leading-tight">{f}</span>
+                  <span className="font-inter text-white leading-tight font-medium opacity-90">{f}</span>
                 </div>
               ))}
             </div>
@@ -286,9 +286,9 @@ export default function ServiceDetailPage({ params }: { params: { slug: string }
           <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
             {service.process.map((p, i) => (
               <div key={i} className="glass rounded-xl p-6 relative group" style={{ border: '1px solid rgba(212,175,55,0.1)' }}>
-                <span className="font-cinzel font-black text-5xl absolute -top-4 -right-2 opacity-10 group-hover:opacity-20 transition-opacity" style={{ color: service.color }}>0{i+1}</span>
-                <h4 className="font-cinzel font-bold text-white mb-3 text-sm tracking-widest">{p.title}</h4>
-                <p className="font-rajdhani text-accent-mid text-xs leading-relaxed">{p.desc}</p>
+                <span className="font-inter font-black text-5xl absolute -top-4 -right-2 opacity-5 group-hover:opacity-10 transition-opacity uppercase tracking-tighter" style={{ color: service.color }}>0{i+1}</span>
+                <h4 className="font-inter font-bold text-white mb-3 text-[10px] tracking-[0.2em] uppercase opacity-80">{p.title}</h4>
+                <p className="font-inter text-accent-mid text-[11px] leading-relaxed opacity-60">{p.desc}</p>
               </div>
             ))}
           </div>
@@ -299,18 +299,18 @@ export default function ServiceDetailPage({ params }: { params: { slug: string }
       <section className="py-24 relative overflow-hidden" style={{ background: '#232322' }}>
         <div className="absolute inset-0 opacity-5" style={{ background: `radial-gradient(circle at center, ${service.color}, transparent 70%)` }} />
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h2 className="font-cinzel font-black text-white text-4xl mb-6">
+          <h2 className="font-inter font-black text-white text-4xl mb-6 tracking-tight uppercase">
             Ready to Start Your <span className="gold-text">{service.title}</span>?
           </h2>
-          <p className="font-rajdhani text-accent-mid text-xl mb-10 max-w-2xl mx-auto">
+          <p className="font-inter text-accent-mid text-xl mb-10 max-w-2xl mx-auto opacity-70 leading-relaxed">
             Book a free consultation today and let&apos;s discuss how we can help your business grow.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/contact" className="btn-gold inline-flex items-center gap-2 px-10 py-5">
+            <Link href="/contact" className="btn-gold inline-flex items-center gap-2 px-12 py-5 text-[11px] font-bold tracking-widest uppercase">
               Start Your Project <ArrowRight size={18} />
             </Link>
-            <a href="https://wa.me/923061610701" target="_blank" rel="noopener noreferrer" className="btn-outline-gold px-10 py-5">
-              💬 WhatsApp Us
+            <a href="https://wa.me/923061610701" target="_blank" rel="noopener noreferrer" className="btn-outline-gold px-12 py-5 text-[11px] font-bold tracking-widest uppercase border-white/10 text-white">
+              <span>💬</span> WhatsApp Us
             </a>
           </div>
         </div>

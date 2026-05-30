@@ -27,24 +27,24 @@ export default function CTA() {
           <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full"
             style={{ background: 'rgba(212,175,55,0.1)', border: '1px solid rgba(212,175,55,0.3)' }}>
             <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-            <span className="font-rajdhani text-xs tracking-[0.3em] text-accent-mid uppercase">Available for New Projects</span>
+            <span className="font-inter text-[10px] tracking-[0.3em] text-accent-mid uppercase font-bold">Available for New Projects</span>
           </div>
 
-          <h2 className="font-cinzel font-black text-white mb-6"
-            style={{ fontSize: 'clamp(2rem, 5vw, 4rem)', lineHeight: 1.1 }}>
+          <h2 className="font-inter font-black text-white mb-6 tracking-tight uppercase tracking-wider"
+            style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)', lineHeight: 1.1 }}>
             Ready to <span className="gold-text">Transform</span> Your Business?
           </h2>
 
-          <p className="font-rajdhani text-accent-mid text-xl leading-relaxed mb-10">
+          <p className="font-inter text-accent-mid text-lg leading-relaxed mb-10 opacity-70">
             Join 30+ businesses that trusted Logitrix Solutions to build their digital future. Let&apos;s discuss your project — for free.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-            <Link href="/contact" className="btn-gold text-base px-10 py-5 flex items-center gap-2">
+            <Link href="/contact" className="btn-gold text-[11px] px-10 py-5 flex items-center gap-2 font-bold tracking-widest uppercase">
               Start Your Project <ArrowRight size={18} />
             </Link>
             <a href="https://wa.me/923061610701" target="_blank" rel="noopener noreferrer"
-              className="btn-outline-gold text-base px-10 py-5 flex items-center gap-2">
+              className="btn-outline-gold text-[11px] px-10 py-5 flex items-center gap-2 font-bold tracking-widest uppercase border-white/10 text-white">
               <span>💬</span> WhatsApp Us
             </a>
           </div>
@@ -57,7 +57,7 @@ export default function CTA() {
               { icon: '📞', text: '24/7 Support' },
               { icon: '🇵🇰', text: 'Based in Pakistan' },
             ].map((item) => (
-              <div key={item.text} className="flex items-center gap-2 text-accent-mid font-rajdhani text-sm">
+              <div key={item.text} className="flex items-center gap-2 text-accent-mid font-inter text-xs font-bold uppercase tracking-widest opacity-60">
                 <span>{item.icon}</span>
                 <span>{item.text}</span>
               </div>

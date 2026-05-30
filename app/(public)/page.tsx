@@ -1,6 +1,6 @@
 import Hero from '@/components/sections/Hero';
 import Services from '@/components/sections/Services';
-import About from '@/components/sections/About';
+import AboutSection from '@/components/sections/About';
 import Portfolio from '@/components/sections/Portfolio';
 import Pricing from '@/components/sections/Pricing';
 import Testimonials from '@/components/sections/Testimonials';
@@ -22,7 +22,7 @@ export default function HomePage() {
     <>
       <Hero />
       <Services />
-      <About />
+      <AboutSection />
       <Process />
       <Portfolio />
       <Testimonials />

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from 'react-hot-toast';
 import Cursor from '@/components/ui/Cursor';
+import FloatingContactGroup from '@/components/ui/FloatingContactGroup';
 import { organizationSchema, websiteSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
@@ -48,7 +49,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
           rel="stylesheet"
         />
         <script
@@ -67,6 +68,7 @@ export default function RootLayout({
       <body className="bg-background antialiased">
         <Cursor />
         {children}
+        <FloatingContactGroup />
         <Toaster
           position="bottom-right"
           toastOptions={{
@@ -74,7 +76,7 @@ export default function RootLayout({
               background: '#232322',
               color: '#d4af37',
               border: '1px solid rgba(212,175,55,0.3)',
-              fontFamily: 'Rajdhani, sans-serif',
+              fontFamily: 'Inter, sans-serif',
             },
             success: {
               iconTheme: { primary: '#ffd700', secondary: '#000' },
