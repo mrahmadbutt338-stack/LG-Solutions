@@ -38,6 +38,7 @@ export const metadata: Metadata = {
   },
 };
 
+// Main layout for Logitrix Solutions
 export default function RootLayout({
   children,
 }: {
