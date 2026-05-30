@@ -2,13 +2,17 @@ const { createServer } = require('http')
 const { parse } = require('url')
 const next = require('next')
 
-const dev = process.env.NODE_ENV !== 'production'
+// Strictly set dev to false if we are not on a local machine
+const dev = process.env.NODE_ENV === 'development'
 const hostname = '0.0.0.0'
 const port = process.env.PORT || 3000
 const app = next({ dev, hostname, port })
 const handle = app.getRequestHandler()
 
-console.log(`🚀 Starting production server on port ${port}...`)
+console.log(`🚀 Starting server in ${dev ? 'DEVELOPMENT' : 'PRODUCTION'} mode on port ${port}...`)
+if (process.env.NODE_ENV && process.env.NODE_ENV !== 'production' && process.env.NODE_ENV !== 'development') {
+  console.warn(`⚠️ Non-standard NODE_ENV detected: "${process.env.NODE_ENV}". Defaulting to production behavior.`)
+}
 
 app.prepare().then(() => {
   createServer(async (req, res) => {
