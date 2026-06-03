@@ -28,7 +28,7 @@ export default function PrivacyPolicyPage() {
               { title: '5. Data Security', content: 'We implement industry-standard security measures to protect your personal information, including SSL encryption, secure data storage, and restricted access controls. However, no method of transmission over the internet is 100% secure, and we cannot guarantee absolute security.' },
               { title: '6. Your Rights', content: 'You have the right to access, correct, or delete your personal information at any time. You may opt out of marketing communications by clicking "unsubscribe" in any email or contacting us directly. For data deletion requests, email us at logitrixsolutions@gmail.com.' },
               { title: '7. Data Retention', content: 'We retain your personal information for as long as necessary to provide services and comply with legal obligations. Contact form submissions are retained for up to 2 years. Newsletter subscriptions are maintained until you unsubscribe.' },
-              { title: '8. Contact Us', content: 'If you have questions about this Privacy Policy, please contact us at logitrixsolutions@gmail.com or call +92 306 161 0701. We will respond to your inquiry within 2 business days.' },
+              { title: '8. Contact Us', content: 'If you have questions about this Privacy Policy, please contact us at logitrixsolutions@gmail.com or call +92 371 474 4978. We will respond to your inquiry within 2 business days.' },
             ].map((section, i) => (
               <div key={i}>
                 <h2 className="font-cinzel font-bold text-white text-lg mb-3" style={{ color: '#d4af37' }}>{section.title}</h2>

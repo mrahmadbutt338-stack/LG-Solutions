@@ -77,7 +77,7 @@ export function organizationSchema() {
     },
     contactPoint: {
       '@type': 'ContactPoint',
-      telephone: '+92-306-161-0701',
+      telephone: '+92-371-474-4978',
       contactType: 'customer service',
       availableLanguage: ['English', 'Urdu'],
     },
@@ -88,7 +88,7 @@ export function organizationSchema() {
       addressLocality: 'Pakistan',
     },
     sameAs: [
-      'https://wa.me/923061610701',
+      'https://wa.me/923714744978',
       'https://instagram.com/logitrixsolutions',
       'https://linkedin.com/company/logitrixsolutions',
     ],

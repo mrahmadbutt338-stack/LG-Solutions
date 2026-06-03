@@ -9,9 +9,9 @@ import toast from 'react-hot-toast';
 import { Phone, Mail, MapPin, MessageSquare, Send, Clock } from 'lucide-react';
 
 const contactInfo = [
-  { icon: Phone, label: 'Phone', value: '+92 306 161 0701', href: 'tel:+923061610701', color: '#4a9eff' },
+  { icon: Phone, label: 'Phone', value: '+92 371 474 4978', href: 'tel:+923714744978', color: '#4a9eff' },
   { icon: Mail, label: 'Email', value: 'logitrixsolutions@gmail.com', href: 'mailto:logitrixsolutions@gmail.com', color: '#ffd700' },
-  { icon: MessageSquare, label: 'WhatsApp', value: '+923061610701', href: 'https://wa.me/923061610701', color: '#25D366' },
+  { icon: MessageSquare, label: 'WhatsApp', value: '+923714744978', href: 'https://wa.me/923714744978', color: '#25D366' },
   { icon: MapPin, label: 'Location', value: 'Pakistan', href: null, color: '#ff6b6b' },
   { icon: Clock, label: 'Response Time', value: 'Within 2 hours', href: null, color: '#cd7f32' },
 ];

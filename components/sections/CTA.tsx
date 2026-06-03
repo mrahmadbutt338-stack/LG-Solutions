@@ -43,7 +43,7 @@ export default function CTA() {
             <Link href="/contact" className="btn-gold text-[11px] px-10 py-5 flex items-center gap-2 font-bold tracking-widest uppercase">
               Start Your Project <ArrowRight size={18} />
             </Link>
-            <a href="https://wa.me/923061610701" target="_blank" rel="noopener noreferrer"
+            <a href="https://wa.me/923714744978" target="_blank" rel="noopener noreferrer"
               className="btn-outline-gold text-[11px] px-10 py-5 flex items-center gap-2 font-bold tracking-widest uppercase border-white/10 text-white">
               <span>💬</span> WhatsApp Us
             </a>

@@ -5,7 +5,7 @@ import ContactForm from '../../../components/sections/Contact';
 
 export const metadata: Metadata = generateSEO({
   title: 'Contact Logitrix Solutions — Get a Free Consultation',
-  description: 'Contact Logitrix Solutions for web development, app development, AI automation & SAAS projects. Call +92 306 161 0701 or email logitrixsolutions@gmail.com.',
+  description: 'Contact Logitrix Solutions for web development, app development, AI automation & SAAS projects. Call +92 371 474 4978 or email logitrixsolutions@gmail.com.',
   keywords: ['contact digital agency Pakistan', 'hire web developer Pakistan', 'get quote web development'],
   url: '/contact',
 });

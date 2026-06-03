@@ -43,8 +43,8 @@ export default function Navbar() {
         <div className="container mx-auto px-6 flex justify-between items-center text-[10px] text-accent-mid font-inter font-bold tracking-widest uppercase opacity-70">
           <span>🇵🇰 Pakistan&apos;s Premium Digital Agency</span>
           <div className="flex items-center gap-6">
-            <a href="tel:+923061610701" className="flex items-center gap-1 hover:text-gold-light transition-colors">
-              <Phone size={11} /> +92 306 161 0701
+            <a href="tel:+923714744978" className="flex items-center gap-1 hover:text-gold-light transition-colors">
+              <Phone size={11} /> +92 371 474 4978
             </a>
             <a href="mailto:logitrixsolutions@gmail.com" className="flex items-center gap-1 hover:text-gold-light transition-colors">
               <Mail size={11} /> logitrixsolutions@gmail.com

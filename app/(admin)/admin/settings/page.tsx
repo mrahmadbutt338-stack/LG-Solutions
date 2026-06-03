@@ -5,9 +5,9 @@ import toast from 'react-hot-toast';
 
 export default function AdminSettingsPage() {
   const [contactInfo, setContactInfo] = useState({
-    phone: '+92 306 161 0701',
+    phone: '+92 371 474 4978',
     email: 'logitrixsolutions@gmail.com',
-    whatsapp: '+923061610701',
+    whatsapp: '+923714744978',
     location: 'Pakistan',
     businessHours: 'Mon-Fri 9am-6pm PKT, Sat 10am-3pm',
   });

@@ -69,10 +69,10 @@ export default function Footer() {
 
               {/* Contact */}
               <div className="space-y-3">
-                <a href="tel:+923061610701"
+                <a href="tel:+923714744978"
                   className="flex items-center gap-2 text-accent-mid hover:text-gold-light transition-colors text-sm font-inter">
                   <Phone size={14} style={{ color: '#d4af37' }} />
-                  +92 306 161 0701
+                  +92 371 474 4978
                 </a>
                 <a href="mailto:logitrixsolutions@gmail.com"
                   className="flex items-center gap-2 text-accent-mid hover:text-gold-light transition-colors text-sm font-inter">
@@ -88,7 +88,7 @@ export default function Footer() {
               {/* Social */}
               <div className="flex items-center gap-4 mt-6">
                 {[
-                  { href: 'https://wa.me/923061610701', label: 'WhatsApp', icon: <FaWhatsapp size={16} /> },
+                  { href: 'https://wa.me/923714744978', label: 'WhatsApp', icon: <FaWhatsapp size={16} /> },
                   { href: 'https://www.facebook.com/share/1bEBCbgwqq/', label: 'Facebook', icon: <FaFacebookF size={16} /> },
                   { href: 'https://www.instagram.com/p/DX6Q2FwE9Lw/?igsh=N3Z5M3E5ZTZ4MzVi', label: 'Instagram', icon: <FaInstagram size={16} /> },
                   { href: 'https://www.linkedin.com/posts/logitrix-solutions_aiautomation-softwaredevelopment-cybersecurity-activity-7456935643869474816-FzdG?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAE0M0hUB1tNb38IHLY3KnVoZ0IZS8IauujU&utm_campaign=copy_link', label: 'LinkedIn', icon: <FaLinkedinIn size={16} /> },

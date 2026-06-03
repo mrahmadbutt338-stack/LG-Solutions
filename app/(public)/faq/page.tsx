@@ -10,7 +10,7 @@ const faqData: Record<string, { q: string; a: string }[]> = {
   General: [
     { q: 'What is Logitrix Solutions?', a: 'Logitrix Solutions is Pakistan\'s premium SAAS-based digital agency specializing in web development, mobile apps, AI automation, and digital strategy. We help businesses build, automate, and scale their digital presence.' },
     { q: 'Where are you located?', a: 'We are based in Pakistan and serve clients globally. Our team works remotely, enabling us to collaborate with clients across different time zones.' },
-    { q: 'How do I get started?', a: 'Simply fill out our contact form, call us at +92 306 161 0701, or message us on WhatsApp. We\'ll schedule a free 30-minute consultation to discuss your project.' },
+    { q: 'How do I get started?', a: 'Simply fill out our contact form, call us at +92 371 474 4978, or message us on WhatsApp. We\'ll schedule a free 30-minute consultation to discuss your project.' },
     { q: 'Do you sign NDAs?', a: 'Absolutely. We sign NDAs before any project discussion. Your ideas and business information are completely confidential.' },
     { q: 'What industries do you serve?', a: 'We work across all industries including e-commerce, healthcare, fintech, real estate, education, logistics, and more. Our solutions are adaptable to any business domain.' },
   ],

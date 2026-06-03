@@ -30,7 +30,7 @@ export default function TermsPage() {
               { title: '7. Limitation of Liability', content: 'Logitrix Solutions\' total liability for any claim arising from our services shall not exceed the amount paid for the specific project in question. We are not liable for indirect, incidental, or consequential damages, loss of revenue, or business interruption.' },
               { title: '8. Termination', content: 'Either party may terminate a project with 14 days written notice. Upon termination, you pay for all work completed to date. Deposits are non-refundable after work has commenced. We will deliver all completed work files upon final payment.' },
               { title: '9. Governing Law', content: 'These terms are governed by the laws of Pakistan. Any disputes shall first be resolved through good-faith negotiation. If unresolved, disputes shall be submitted to binding arbitration in Pakistan.' },
-              { title: '10. Contact', content: 'For questions about these terms, contact us at logitrixsolutions@gmail.com or +92 306 161 0701. We\'re happy to clarify any aspect of our terms before you engage our services.' },
+              { title: '10. Contact', content: 'For questions about these terms, contact us at logitrixsolutions@gmail.com or +92 371 474 4978. We\'re happy to clarify any aspect of our terms before you engage our services.' },
             ].map((section, i) => (
               <div key={i}>
                 <h2 className="font-cinzel font-bold text-lg mb-3" style={{ color: '#d4af37' }}>{section.title}</h2>

@@ -3,7 +3,7 @@
 import { FaWhatsapp, FaEnvelope } from 'react-icons/fa';
 
 export default function FloatingContactGroup() {
-  const whatsappNumber = '923061610701';
+  const whatsappNumber = '923714744978';
   const emailAddress = 'logitrixsolutions@gmail.com';
   const whatsappMessage = encodeURIComponent('Hi Logitrix Solutions! I would like to discuss a project.');
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
