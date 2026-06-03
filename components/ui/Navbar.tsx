@@ -111,7 +111,7 @@ export default function Navbar() {
             {/* CTA */}
             <div className="hidden lg:flex items-center gap-3">
               <Link
-                href="https://wa.me/923061610701"
+                href="https://wa.me/923714744978"
                 target="_blank"
                 className="flex items-center gap-2 text-[10px] font-inter font-bold tracking-widest text-accent-mid hover:text-green-400 transition-colors uppercase"
               >
@@ -169,8 +169,8 @@ export default function Navbar() {
             ))}
           </div>
           <div className="mt-8 space-y-4 border-t border-white/5 pt-8">
-            <a href="tel:+923061610701" className="flex items-center gap-2 text-accent-mid hover:text-gold-light transition-colors font-inter text-xs font-bold uppercase tracking-widest opacity-60">
-              <Phone size={14} /> +92 306 161 0701
+            <a href="tel:+923714744978" className="flex items-center gap-2 text-accent-mid hover:text-gold-light transition-colors font-inter text-xs font-bold uppercase tracking-widest opacity-60">
+              <Phone size={14} /> +92 371 474 4978
             </a>
             <Link href="/contact" className="btn-gold w-full text-center text-[10px] py-4 font-bold tracking-widest uppercase">
               GET STARTED

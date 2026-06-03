@@ -111,7 +111,7 @@ export default function FAQPage() {
             <p className="font-rajdhani text-accent-mid mb-6">Our team is happy to answer any specific questions about your project.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link href="/contact" className="btn-gold">Get in Touch</Link>
-              <a href="https://wa.me/923061610701" target="_blank" rel="noopener noreferrer" className="btn-outline-gold">💬 WhatsApp Us</a>
+              <a href="https://wa.me/923714744978" target="_blank" rel="noopener noreferrer" className="btn-outline-gold">💬 WhatsApp Us</a>
             </div>
           </div>
         </div>

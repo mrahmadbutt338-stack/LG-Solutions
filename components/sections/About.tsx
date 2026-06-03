@@ -123,7 +123,7 @@ export default function About() {
               <Link href="/about-us" className="btn-gold inline-flex items-center gap-2 text-sm">
                 Our Story <ArrowRight size={14} />
               </Link>
-              <a href="https://wa.me/923061610701" target="_blank" rel="noopener noreferrer"
+              <a href="https://wa.me/923714744978" target="_blank" rel="noopener noreferrer"
                 className="btn-outline-gold text-sm">
                 Talk to Us
               </a>

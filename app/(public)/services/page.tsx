@@ -238,7 +238,7 @@ export default function ServicesPage() {
             <Link href="/contact" className="btn-gold inline-flex items-center gap-2 px-10 py-4 text-[11px] font-bold tracking-widest uppercase">
               Free Consultation <ArrowRight size={16} />
             </Link>
-            <a href="https://wa.me/923061610701" target="_blank" rel="noopener noreferrer"
+            <a href="https://wa.me/923714744978" target="_blank" rel="noopener noreferrer"
               className="btn-outline-gold inline-flex items-center gap-2 px-10 py-4 text-[11px] font-bold tracking-widest uppercase border-white/10 text-white">
               💬 WhatsApp Now
             </a>

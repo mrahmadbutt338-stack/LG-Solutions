@@ -100,10 +100,10 @@ export async function sendAutoReply(data: ContactEmailData) {
             ${data.timeline ? `<p style="margin:4px 0">Timeline: ${data.timeline}</p>` : ''}
           </div>
           <p>In the meantime, feel free to reach us directly:</p>
-          <div class="contact-item">📞 <a href="tel:+923061610701">+92 306 161 0701</a></div>
-          <div class="contact-item">💬 <a href="https://wa.me/923061610701">WhatsApp Us</a></div>
-          <div class="contact-item">🌐 <a href="https://logitrixsolutions.com">logitrixsolutions.com</a></div>
-          <a href="https://wa.me/923061610701" class="cta">Chat on WhatsApp</a>
+          <div class="contact-item">📞 <a href="tel:+923714744978">+92 371 474 4978</a></div>
+          <div class="contact-item">💬 <a href="https://wa.me/923714744978">WhatsApp Us</a></div>
+          <div class="contact-item">📧 <a href="mailto:logitrixsolutions@gmail.com">logitrixsolutions@gmail.com</a></div>
+          <a href="https://wa.me/923714744978" class="cta">Chat on WhatsApp</a>
           <div class="footer">
             <p>Logitrix Solutions — We Build. We Automate. We Scale.</p>
             <p>Pakistan | logitrixsolutions@gmail.com</p>

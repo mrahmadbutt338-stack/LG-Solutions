@@ -106,7 +106,7 @@ export default function Contact() {
 
             {/* Quick WhatsApp */}
             <a
-              href="https://wa.me/923061610701?text=Hi! I'd like to discuss a project with Logitrix Solutions."
+              href="https://wa.me/923714744978?text=Hi! I'd like to discuss a project with Logitrix Solutions."
               target="_blank"
               rel="noopener noreferrer"
               className="btn-gold w-full text-center flex items-center justify-center gap-2 mt-4 text-[11px] font-bold tracking-widest uppercase py-4"
