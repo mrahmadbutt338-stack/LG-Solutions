@@ -8,7 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/about-us`, priority: 0.9 },
     { url: `${siteUrl}/services`, priority: 0.9 },
     { url: `${siteUrl}/portfolio`, priority: 0.8 },
-    { url: `${siteUrl}/pricing`, priority: 0.8 },
     { url: `${siteUrl}/blog`, priority: 0.8 },
     { url: `${siteUrl}/contact`, priority: 0.9 },
     { url: `${siteUrl}/careers`, priority: 0.7 },

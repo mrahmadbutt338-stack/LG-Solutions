@@ -1,29 +1,8 @@
 import type { Metadata } from 'next';
-import { Inter, Cinzel, Rajdhani } from 'next/font/google';
 import './globals.css';
 import { Toaster } from 'react-hot-toast';
-import Cursor from '../components/ui/Cursor';
-import FloatingContactGroup from '../components/ui/FloatingContactGroup';
-import { organizationSchema, websiteSchema } from '../lib/seo';
-
-const inter = Inter({
-  subsets: ['latin'],
-  display: 'swap',
-  variable: '--font-inter',
-});
-
-const cinzel = Cinzel({
-  subsets: ['latin'],
-  display: 'swap',
-  variable: '--font-cinzel',
-});
-
-const rajdhani = Rajdhani({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
-  display: 'swap',
-  variable: '--font-rajdhani',
-});
+import Cursor from '@/components/ui/Cursor';
+import { organizationSchema, websiteSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
   title: {
@@ -58,15 +37,20 @@ export const metadata: Metadata = {
   },
 };
 
-// Main layout for Logitrix Solutions
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`scroll-smooth ${inter.variable} ${cinzel.variable} ${rajdhani.variable}`}>
+    <html lang="en" className="scroll-smooth">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+          rel="stylesheet"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -83,7 +67,6 @@ export default function RootLayout({
       <body className="bg-background antialiased">
         <Cursor />
         {children}
-        <FloatingContactGroup />
         <Toaster
           position="bottom-right"
           toastOptions={{

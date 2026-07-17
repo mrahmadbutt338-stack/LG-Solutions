@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { Check, Star } from 'lucide-react';
-import SectionHeader from '../ui/SectionHeader';
+import SectionHeader from '@/components/ui/SectionHeader';
 
 const plans = [
   {

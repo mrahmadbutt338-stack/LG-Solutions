@@ -9,19 +9,19 @@ export const metadata: Metadata = {
 const perks = [
   { icon: '🏠', title: 'Remote First', desc: 'Work from anywhere in Pakistan — or the world.' },
   { icon: '⏰', title: 'Flexible Hours', desc: 'Work when you\'re at your best. Results matter, not hours.' },
-  { icon: '📚', title: 'Learning Budget', desc: 'PKR 50K/year for courses, books, and conferences.' },
+  { icon: '📚', title: 'Learning Budget', desc: 'Annual budget for courses, books, and conferences.' },
   { icon: '🚀', title: 'Career Growth', desc: 'Clear growth path from junior to senior to lead.' },
-  { icon: '💰', title: 'Competitive Pay', desc: 'Market-competitive salaries paid in USD.' },
+  { icon: '💰', title: 'Competitive Pay', desc: 'Market-competitive salaries.' },
   { icon: '🎉', title: 'Team Culture', desc: 'Monthly team events, annual retreats, and lots of fun.' },
 ];
 
 const openPositions = [
-  { title: 'Senior React Developer', dept: 'Engineering', type: 'Full-Time', location: 'Remote, Pakistan', salary: '$1,500 - $2,500/mo' },
-  { title: 'Flutter Developer', dept: 'Mobile', type: 'Full-Time', location: 'Remote, Pakistan', salary: '$1,200 - $2,000/mo' },
-  { title: 'AI/ML Engineer', dept: 'AI', type: 'Full-Time', location: 'Remote', salary: '$2,000 - $3,500/mo' },
-  { title: 'UI/UX Designer', dept: 'Design', type: 'Full-Time', location: 'Remote, Pakistan', salary: '$800 - $1,500/mo' },
-  { title: 'Social Media Manager', dept: 'Marketing', type: 'Full-Time', location: 'Remote, Pakistan', salary: '$500 - $900/mo' },
-  { title: 'Business Development Executive', dept: 'Sales', type: 'Full-Time', location: 'Remote, Pakistan', salary: '$600 - $1,200/mo + Commission' },
+  { title: 'Senior React Developer', dept: 'Engineering', type: 'Full-Time', location: 'Remote, Pakistan' },
+  { title: 'Flutter Developer', dept: 'Mobile', type: 'Full-Time', location: 'Remote, Pakistan' },
+  { title: 'AI/ML Engineer', dept: 'AI', type: 'Full-Time', location: 'Remote' },
+  { title: 'UI/UX Designer', dept: 'Design', type: 'Full-Time', location: 'Remote, Pakistan' },
+  { title: 'Social Media Manager', dept: 'Marketing', type: 'Full-Time', location: 'Remote, Pakistan' },
+  { title: 'Business Development Executive', dept: 'Sales', type: 'Full-Time', location: 'Remote, Pakistan' },
 ];
 
 export default function CareersPage() {
@@ -75,7 +75,6 @@ export default function CareersPage() {
                       <span className="tag-gold">{pos.dept}</span>
                       <span>📍 {pos.location}</span>
                       <span>⏰ {pos.type}</span>
-                      <span style={{ color: '#d4af37' }}>💰 {pos.salary}</span>
                     </div>
                   </div>
                   <a href={`mailto:logitrixsolutions@gmail.com?subject=Application: ${pos.title}`}

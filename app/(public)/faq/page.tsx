@@ -21,13 +21,6 @@ const faqData: Record<string, { q: string; a: string }[]> = {
     { q: 'Can you revamp my existing website?', a: 'Absolutely. We specialize in website redesigns, performance optimization, and technology migrations. We can modernize any existing digital product.' },
     { q: 'Do you provide hosting and domain services?', a: 'We assist with hosting setup and domain configuration on platforms like Vercel, AWS, and DigitalOcean. We can manage your hosting or hand it over to you.' },
   ],
-  Pricing: [
-    { q: 'How much does a website cost?', a: 'Website costs vary by complexity. A simple landing page starts at $299, while a full web application ranges from $1,500 to $10,000+. We provide free detailed quotes.' },
-    { q: 'Do you offer payment plans?', a: 'Yes! For projects over $500, we offer installment plans: 50% upfront and 50% on delivery. For larger projects, we can arrange monthly milestone-based payments.' },
-    { q: 'Are there hidden fees?', a: 'Never. We provide complete, transparent quotes upfront. The only additional costs would be third-party services (hosting, domain, API subscriptions) that you control.' },
-    { q: 'What payment methods do you accept?', a: 'We accept bank transfers, Easypaisa, JazzCash, PayPal, Wise, and international wire transfers. We can invoice in USD or PKR.' },
-    { q: 'Do you offer refunds?', a: 'We offer a 30-day money-back guarantee if we haven\'t delivered as promised. Client satisfaction is our top priority.' },
-  ],
   Process: [
     { q: 'How long does a project take?', a: 'Timelines vary: landing pages take 1-2 weeks, web applications 4-12 weeks, mobile apps 8-16 weeks, and SAAS platforms 16-24+ weeks. We provide detailed timelines in our proposal.' },
     { q: 'How do you communicate during the project?', a: 'We use Slack, WhatsApp, and weekly video calls for communication. You\'ll have direct access to your project manager and lead developer throughout.' },
@@ -45,7 +38,7 @@ const faqData: Record<string, { q: string; a: string }[]> = {
   Support: [
     { q: 'What does post-launch support include?', a: 'Post-launch support covers bug fixes, minor updates, security patches, performance monitoring, and technical guidance during the support period.' },
     { q: 'How quickly do you respond to queries?', a: 'We respond within 2 business hours via email/WhatsApp. For urgent production issues, our response time is under 1 hour.' },
-    { q: 'Do you offer ongoing maintenance packages?', a: 'Yes! Our monthly maintenance packages start at $99/mo and include security updates, content updates, performance optimization, and priority support.' },
+    { q: 'Do you offer ongoing maintenance packages?', a: 'Yes! Our monthly maintenance packages include security updates, content updates, performance optimization, and priority support.' },
     { q: 'Can I request new features after launch?', a: 'Absolutely. We offer feature development as ongoing engagements or one-time projects, whichever suits your budget and timeline.' },
     { q: 'What if I\'m not satisfied with the work?', a: 'We have a rigorous revision process and work until you\'re completely satisfied. If there are fundamental issues, our 30-day guarantee protects your investment.' },
   ],

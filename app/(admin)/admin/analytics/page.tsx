@@ -55,7 +55,6 @@ export default function AdminAnalyticsPage() {
               { page: '/services', views: 243 },
               { page: '/contact', views: 198 },
               { page: '/portfolio', views: 156 },
-              { page: '/pricing', views: 98 },
             ].map(p => (
               <div key={p.page} className="flex justify-between font-rajdhani text-sm py-2 border-b border-gold-dark/5">
                 <span className="text-accent-mid font-mono text-xs">{p.page}</span>

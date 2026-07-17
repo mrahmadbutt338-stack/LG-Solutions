@@ -27,7 +27,6 @@ const services = [
       '3-Month Post-Launch Support',
     ],
     tech: ['React', 'Next.js', 'Node.js', 'TypeScript', 'PostgreSQL', 'Tailwind CSS'],
-    price: '$299',
     timeline: '2-8 weeks',
     color: '#4a9eff',
     emoji: '🌐',
@@ -48,7 +47,6 @@ const services = [
       'Ongoing Maintenance & Updates',
     ],
     tech: ['React Native', 'Flutter', 'Swift', 'Kotlin', 'Firebase', 'Expo'],
-    price: '$999',
     timeline: '6-14 weeks',
     color: '#7c5cbf',
     emoji: '📱',
@@ -69,7 +67,6 @@ const services = [
       'AI Model Fine-Tuning',
     ],
     tech: ['OpenAI', 'LangChain', 'Python', 'FastAPI', 'Pinecone', 'Hugging Face'],
-    price: '$799',
     timeline: '3-10 weeks',
     color: '#00c896',
     emoji: '🤖',
@@ -90,7 +87,6 @@ const services = [
       'Brand Voice Development',
     ],
     tech: ['Instagram', 'Facebook', 'LinkedIn', 'X/Twitter', 'TikTok', 'YouTube'],
-    price: '$199',
     timeline: 'Ongoing / Monthly',
     color: '#ff6b6b',
     emoji: '📣',
@@ -111,7 +107,6 @@ const services = [
       'Analytics & Reporting',
     ],
     tech: ['Next.js', 'PostgreSQL', 'Redis', 'AWS', 'Stripe', 'Prisma'],
-    price: '$2,999',
     timeline: '12-24 weeks',
     color: '#fdbe33',
     emoji: '☁️',
@@ -132,7 +127,6 @@ const services = [
       'Monthly Performance Reports',
     ],
     tech: ['SEMrush', 'Ahrefs', 'Google Analytics 4', 'Search Console', 'Screaming Frog'],
-    price: '$299',
     timeline: 'Ongoing / 3 months minimum',
     color: '#ff9f43',
     emoji: '📈',
@@ -177,10 +171,6 @@ export default function ServicesPage() {
               >
                 <div className="mb-6 flex justify-between items-start">
                   <div className="text-4xl">{service.emoji}</div>
-                  <div className="text-right">
-                    <p className="font-inter text-[9px] tracking-widest text-accent-dark uppercase font-bold">Starting From</p>
-                    <p className="font-inter font-black text-xl tracking-tight" style={{ color: service.color }}>{service.price}</p>
-                  </div>
                 </div>
 
                 <h2 className="font-inter font-bold text-white text-xl mb-3 tracking-tight">{service.title}</h2>

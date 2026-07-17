@@ -30,7 +30,6 @@ const services = [
       { title: 'Optimization', desc: 'Ensuring top-tier performance and SEO.' },
     ],
     tech: ['React', 'Next.js', 'Node.js', 'TypeScript', 'PostgreSQL', 'Tailwind CSS'],
-    price: '$299',
     timeline: '2-8 weeks',
     color: '#4a9eff',
   },
@@ -58,7 +57,6 @@ const services = [
       { title: 'Submission', desc: 'Handling the complex store approval process.' },
     ],
     tech: ['React Native', 'Flutter', 'Swift', 'Kotlin', 'Firebase', 'Expo'],
-    price: '$999',
     timeline: '6-14 weeks',
     color: '#7c5cbf',
   },
@@ -86,7 +84,6 @@ const services = [
       { title: 'Monitoring', desc: 'Continuous performance tracking and updates.' },
     ],
     tech: ['OpenAI', 'LangChain', 'Python', 'FastAPI', 'Pinecone', 'Hugging Face'],
-    price: '$799',
     timeline: '3-10 weeks',
     color: '#00c896',
   },
@@ -114,7 +111,6 @@ const services = [
       { title: 'Reporting', desc: 'Analyzing results and optimizing strategy.' },
     ],
     tech: ['Instagram', 'Facebook', 'LinkedIn', 'X/Twitter', 'TikTok', 'YouTube'],
-    price: '$199',
     timeline: 'Ongoing / Monthly',
     color: '#ff6b6b',
   },
@@ -142,7 +138,6 @@ const services = [
       { title: 'Scaling', desc: 'Setting up auto-scaling cloud infrastructure.' },
     ],
     tech: ['Next.js', 'PostgreSQL', 'Redis', 'AWS', 'Stripe', 'Prisma'],
-    price: '$2,999',
     timeline: '12-24 weeks',
     color: '#fdbe33',
   },
@@ -170,7 +165,6 @@ const services = [
       { title: 'Monitoring', desc: 'Tracking rankings and organic traffic growth.' },
     ],
     tech: ['SEMrush', 'Ahrefs', 'Google Analytics 4', 'Search Console', 'Screaming Frog'],
-    price: '$299',
     timeline: 'Ongoing / 3 months min',
     color: '#ff9f43',
   },
@@ -220,8 +214,6 @@ export default function ServiceDetailPage({ params }: { params: { slug: string }
               </p>
             </div>
             <div className="glass rounded-2xl p-8 lg:w-80" style={{ border: '1px solid rgba(212,175,55,0.2)' }}>
-              <p className="font-inter text-[10px] tracking-widest text-accent-dark uppercase mb-2 font-bold opacity-60">Starting From</p>
-              <p className="font-inter font-black text-4xl mb-4 tracking-tighter" style={{ color: service.color }}>{service.price}</p>
               <div className="space-y-4 mb-6">
                 <div className="flex justify-between text-[11px] font-inter uppercase tracking-wider font-bold">
                   <span className="text-accent-dark">Timeline</span>

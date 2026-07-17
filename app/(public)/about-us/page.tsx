@@ -13,7 +13,7 @@ export const metadata: Metadata = generateSEO({
 const values = [
   { icon: '💡', title: 'Innovation', desc: 'We embrace cutting-edge technologies and creative solutions to stay ahead of industry trends.' },
   { icon: '🏆', title: 'Excellence', desc: 'Every project is executed with meticulous attention to detail and relentless pursuit of quality.' },
-  { icon: '🤝', title: 'Integrity', desc: 'Transparent communication, honest pricing, and ethical business practices in everything we do.' },
+  { icon: '🤝', title: 'Integrity', desc: 'Transparent communication and ethical business practices in everything we do.' },
   { icon: '🎯', title: 'Results-Driven', desc: 'We measure success by the real business outcomes we deliver for our clients.' },
   { icon: '👥', title: 'Collaboration', desc: 'Your team becomes our team. We work as true partners invested in your success.' },
   { icon: '⚡', title: 'Client-First', desc: 'Your vision, goals, and satisfaction are always at the center of every decision we make.' },
@@ -70,7 +70,7 @@ export default function AboutPage() {
             <div>
               <h2 className="font-inter font-black text-white text-3xl mb-6 tracking-tight">Our <span className="gold-text">Story</span></h2>
               <p className="font-inter text-accent-mid leading-relaxed text-base mb-5 opacity-80">
-                Logitrix Solutions was founded with a simple but powerful belief: that Pakistan deserves world-class digital services at accessible prices. We started as a small web development studio and grew into a full-service SAAS agency.
+                Logitrix Solutions was founded with a simple but powerful belief: that Pakistan deserves world-class digital services. We started as a small web development studio and grew into a full-service SAAS agency.
               </p>
               <p className="font-inter text-accent-mid leading-relaxed mb-5 text-base opacity-80">
                 Today, we&apos;re a team of passionate engineers, designers, and strategists who combine technical expertise with creative excellence. Our focus is simple — deliver measurable results that transform businesses.
