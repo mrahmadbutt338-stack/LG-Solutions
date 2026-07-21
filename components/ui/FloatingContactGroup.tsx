@@ -1,8 +1,10 @@
 'use client';
 
 import { FaWhatsapp, FaEnvelope } from 'react-icons/fa';
+import { useIntroStore } from '@/lib/store/useIntroStore';
 
 export default function FloatingContactGroup() {
+  const introFinished = useIntroStore((state) => state.introFinished);
   const whatsappNumber = '923714744978';
   const emailAddress = 'logitrixsolutions@gmail.com';
   const whatsappMessage = encodeURIComponent('Hi Logitrix Solutions! I would like to discuss a project.');
@@ -10,7 +12,7 @@ export default function FloatingContactGroup() {
   const emailUrl = `mailto:${emailAddress}?subject=${encodeURIComponent('Project Inquiry')}`;
 
   return (
-    <div className="fixed bottom-6 right-6 z-[9999] flex flex-col items-end gap-4">
+    <div className={`fixed bottom-6 right-6 z-[9999] flex flex-col items-end gap-4 transition-all duration-1000 ease-[cubic-bezier(0.19,1,0.22,1)] ${introFinished ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10 pointer-events-none'}`}>
       {/* Email Button */}
       <a
         href={emailUrl}

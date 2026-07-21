@@ -1,17 +1,23 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { useIntroStore } from '@/lib/store/useIntroStore';
 
 export default function Loader() {
   const [progress, setProgress] = useState(0);
   const [done, setDone] = useState(false);
+  const [unmount, setUnmount] = useState(false);
 
   useEffect(() => {
     const interval = setInterval(() => {
       setProgress((prev) => {
         if (prev >= 100) {
           clearInterval(interval);
-          setTimeout(() => setDone(true), 400);
+          setTimeout(() => setDone(true), 200);
+          setTimeout(() => {
+            setUnmount(true);
+            useIntroStore.getState().setLoaderFinished(true);
+          }, 1200);
           return 100;
         }
         return prev + Math.random() * 15;
@@ -20,14 +26,13 @@ export default function Loader() {
     return () => clearInterval(interval);
   }, []);
 
-  if (done) return null;
+  if (unmount) return null;
 
   return (
     <div
-      className="fixed inset-0 z-[99999] flex flex-col items-center justify-center transition-opacity duration-500"
+      className={`fixed inset-0 z-[99999] flex flex-col items-center justify-center transition-transform duration-1000 ease-[cubic-bezier(0.76,0,0.24,1)] ${done ? '-translate-y-full' : 'translate-y-0'}`}
       style={{
         background: '#0d0d0c',
-        opacity: done ? 0 : 1,
       }}
     >
       {/* Rotating rings */}

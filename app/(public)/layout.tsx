@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Navbar from '../../components/ui/Navbar';
 import Footer from '../../components/ui/Footer';
 import Loader from '../../components/ui/Loader';
+import FloatingContactGroup from '../../components/ui/FloatingContactGroup';
 
 export const metadata: Metadata = {
   title: 'Logitrix Solutions — Premium Digital Agency Pakistan',
@@ -20,6 +21,7 @@ export default function PublicLayout({
       <Navbar />
       <main>{children}</main>
       <Footer />
+      <FloatingContactGroup />
     </>
   );
 }

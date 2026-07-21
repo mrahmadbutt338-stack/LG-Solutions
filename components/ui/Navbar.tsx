@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { Menu, X, Phone, Mail } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { useIntroStore } from '@/lib/store/useIntroStore';
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -21,6 +22,13 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const pathname = usePathname();
+  const introFinished = useIntroStore((state) => state.introFinished);
+  
+  // Is this the home page where the intro animation should run?
+  const isHome = pathname === '/';
+  
+  // If we are on the home page and intro is not finished, hide the navbar
+  const hideNav = isHome && !introFinished;
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
@@ -40,15 +48,20 @@ export default function Navbar() {
   return (
     <>
       {/* Top bar */}
-      <div className="hidden md:block bg-black/50 border-b border-gold-dark/20 py-1.5">
-        <div className="container mx-auto px-6 flex justify-between items-center text-[10px] text-accent-mid font-inter font-bold tracking-widest uppercase opacity-70">
+      <div 
+        className={cn(
+          "hidden md:block relative z-50 bg-black/50 border-b border-gold-dark/20 py-1.5 transition-all duration-[1000ms] ease-[cubic-bezier(0.19,1,0.22,1)]",
+          hideNav ? "-translate-y-full opacity-0" : "translate-y-0 opacity-100"
+        )}
+      >
+        <div className="container mx-auto px-6 flex justify-between items-center text-[9px] text-accent-mid font-inter font-bold tracking-widest uppercase opacity-70">
           <span>🇵🇰 Pakistan&apos;s Premium Digital Agency</span>
           <div className="flex items-center gap-6">
             <a href="tel:+923061610701" className="flex items-center gap-1 hover:text-gold-light transition-colors">
-              <Phone size={11} /> +92 306 161 0701
+              <Phone size={10} /> +92 306 161 0701
             </a>
             <a href="mailto:logitrixsolutions@gmail.com" className="flex items-center gap-1 hover:text-gold-light transition-colors">
-              <Mail size={11} /> logitrixsolutions@gmail.com
+              <Mail size={10} /> logitrixsolutions@gmail.com
             </a>
           </div>
         </div>
@@ -56,10 +69,11 @@ export default function Navbar() {
 
       <nav
         className={cn(
-          'fixed top-0 left-0 right-0 z-50 transition-all duration-500 md:top-[29px]',
+          'fixed left-0 right-0 z-50 transition-all duration-[1000ms] ease-[cubic-bezier(0.19,1,0.22,1)]',
           scrolled
-            ? 'bg-background/95 backdrop-blur-xl border-b border-gold-dark/20 shadow-[0_4px_30px_rgba(0,0,0,0.5)]'
-            : 'bg-transparent'
+            ? 'top-0 bg-background/95 backdrop-blur-xl border-b border-gold-dark/20 shadow-[0_4px_30px_rgba(0,0,0,0.5)]'
+            : 'top-0 md:top-[29px] bg-transparent',
+          hideNav ? '-translate-y-[80px] opacity-0' : 'translate-y-0 opacity-100'
         )}
       >
         <div className="container mx-auto px-6">
@@ -78,10 +92,10 @@ export default function Navbar() {
                 />
               </div>
               <div className="flex flex-col">
-                <span className="font-inter font-black text-white text-lg tracking-tight leading-none group-hover:text-gold-light transition-colors">
+                <span className="font-inter font-black text-white text-base tracking-tight leading-none group-hover:text-gold-light transition-colors">
                   LOGITRIX
                 </span>
-                <span className="font-inter text-[8px] tracking-[0.4em] text-accent-mid uppercase font-bold">
+                <span className="font-inter text-[7px] tracking-[0.4em] text-accent-mid uppercase font-bold">
                   Solutions
                 </span>
               </div>
@@ -94,13 +108,18 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   className={cn(
-                    'font-inter font-bold text-[11px] tracking-[0.2em] uppercase transition-all duration-300 relative group',
+                    'font-inter font-bold text-[10px] tracking-[0.2em] uppercase transition-all duration-300 relative group',
                     pathname === link.href
                       ? 'text-gold-light'
                       : 'text-accent-mid hover:text-white'
                   )}
                 >
-                  {link.label}
+                  <span className="relative overflow-hidden block h-[16px]">
+                    <span className="flex flex-col transition-transform duration-300 group-hover:-translate-y-1/2">
+                      <span className="h-[16px] flex items-center leading-none">{link.label}</span>
+                      <span className="h-[16px] flex items-center leading-none">{link.label}</span>
+                    </span>
+                  </span>
                   <span className={cn(
                     'absolute -bottom-1 left-0 h-[1px] bg-gold-light transition-all duration-300',
                     pathname === link.href ? 'w-full' : 'w-0 group-hover:w-full'
@@ -114,13 +133,18 @@ export default function Navbar() {
               <Link
                 href="https://wa.me/923061610701"
                 target="_blank"
-                className="flex items-center gap-2 text-[10px] font-inter font-bold tracking-widest text-accent-mid hover:text-green-400 transition-colors uppercase"
+                className="flex items-center gap-2 text-[9px] font-inter font-bold tracking-widest text-accent-mid hover:text-green-400 transition-colors uppercase"
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
                 WhatsApp
               </Link>
-              <Link href="/contact" className="btn-gold text-[10px] py-2 px-5 font-bold tracking-widest uppercase">
-                GET STARTED
+              <Link href="/contact" className="relative group -skew-x-12 shadow-[0_0_15px_rgba(212,175,55,0.2)] hover:shadow-[0_0_30px_rgba(255,215,0,0.6)] hover:-translate-y-0.5 hover:scale-105 transition-all duration-300">
+                <div className="absolute inset-0 bg-gradient-to-r from-gold-dark to-gold-light group-hover:from-gold-light group-hover:to-[#fff3b0] transition-colors duration-300" />
+                <div className="relative px-8 py-2.5 flex items-center justify-center skew-x-12">
+                  <span className="font-inter font-bold text-[10px] text-black tracking-[0.2em] uppercase whitespace-nowrap">
+                    GET STARTED
+                  </span>
+                </div>
               </Link>
             </div>
 
